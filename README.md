@@ -75,3 +75,45 @@ LLM generisanje uz SymPy proveru je dodatni izvor za tekstualne zadatke. Predlo�
 - RDF model šablona i SHACL oblik za njega.
 - Prvi šablon za 8.F.B.4 (nagib i početna vrednost iz dve tačke), registrovan u Reasoning Gym.
 - Pokretanje baseline generatora (mathgenerator, DeepMind `linear_1d`/`linear_2d`).
+---
+
+## Nedelja 3
+
+### Konsultacije
+- Otvorena pitanja: kako se zadatak povezuje sa kompetencijom (način rada biblioteke) i kako se definiše težina, uključujući više nivoa težine za istu kompetenciju.
+- Odluka: generator se gradi na Reasoning Gym, a težina se definiše **strukturno**, kao skup svojstava zadatka koja se mogu izmeriti iz samog zadatka, bez podataka o rešavanju.
+
+### Kako Reasoning Gym radi
+- Pregledan izvorni kod (`ProceduralDataset`, `BaseCurriculum`, `ScalarAttributeDefinition`, `register_dataset`, `rg.factory`). Zadatak je rečnik sa pitanjem, odgovorom i metapodacima; nivo je indeks u listi vrednosti jednog atributa.
+- Reasoning Gym ne zna za kompetencije. Vrednosti atributa za njega su samo oznake, a njihovo značenje određuje Python kod koji pravi zadatak.
+- Reasoning Gym preuzima opšti deo posla: registar zadataka po imenu, kurikulum, seed i ocenjivanje. Domensko znanje (šta je težina, koja veština se meri) je u šablonu. Biblioteka je izabrana zbog standardnog formata koji koriste alati za treniranje i evaluaciju jezičkih modela i zbog mogućnosti mešanja sa ugrađenim zadacima.
+
+### Definicija težine
+- **Atribut težine** menja zadatak u okviru iste veštine (npr. vrsta nagiba, broj parova, zamka). **Atribut kompetencije** menja koju veštinu iz grafa zadatak meri (npr. tabela ili parovi, matematički ili realni kontekst). Pravilo razdvajanja: svojstvo koje dodaje veštinu iz grafa je atribut kompetencije.
+- Težina zadatka je vektor nivoa po atributima, a za sortiranje se koristi zbir nivoa.
+- Svaki atribut ima obrazloženje u ontologiji. Za svaki šablon postoji funkcija koja nivoe ponovo računa iz gotovog zadatka, pa se zadati i stvarni nivo mogu uporediti.
+
+### Ontologija šablona
+- `sabloni.ttl`: rečnik (šablon, atribut težine, nivo, atribut kompetencije, pravilo kompetencije, uslov, scenario, nekompatibilnost) i dva šablona.
+- Pravilo kompetencije povezuje uslov nad atributima (npr. `prikaz = tabela`) sa learning component-om iz Learning Commons podgrafa (`sab:meri`). Q-matica se tako dobija po konstrukciji.
+- `oblici.ttl`: SHACL oblici. Proveravaju obavezna polja, obrazloženje i bar dva nivoa po atributu, da veština u pravilu podržava standard šablona i da uslov koristi dozvoljenu vrednost atributa.
+- SHACL SPARQL ograničenja ne dozvoljavaju `VALUES`, pa su upiti napisani sa `UNION`/`BIND`.
+
+### Generator (`lfgen`)
+- Opšti deo čita šablone SPARQL-om, proverava SHACL i pokrivenost pravila, i za svaki šablon automatski pravi i registruje klase Config, Curriculum i Dataset. Novi šablon ne zahteva izmenu opšteg koda.
+- Svaki tip zadatka ima modul sa četiri funkcije: čitanje tekstova iz grafa, pravljenje zadatka, merenje nivoa iz zadatka i ocenjivanje odgovora.
+- Metapodaci zadatka sadrže šablon, standard, kompetencije (UUID veština), svojstva i težinu (zadati i izmereni nivoi, zbir).
+- **8.F.B.4, `lf_8fb4_dve_tacke`** (nagib i početna vrednost iz dve tačke): atributi težine su vrsta nagiba, položaj tačaka i opseg brojeva (po 4 nivoa); atributi kompetencije su kontekst, reprezentacija i šta se traži; 8 pravila i 5 scenarija za realni kontekst. Odgovor se računa SymPy-jem; ocenjivanje prihvata razlomke, decimale, decimalni zarez i oblik y = kx + n.
+- **8.F.A.1, `lf_8fa1_funkcija`** (da li je relacija funkcija): atributi težine su zamka (nema zamke / isti y / ponovljen par) i broj parova (3, 5, 7); atribut kompetencije je prikaz (tabela ili parovi), sa dve veštine. Odgovori „da“ i „ne“ su podjednako zastupljeni.
+
+### Provera
+- 145 testova prolazi.
+- 8.F.B.4: 67.200 zadataka, svi odgovori se slažu sa SymPy rešenjem, a izmereni nivoi su jednaki zadatim.
+- 8.F.A.1: 500 zadataka po nivou i prikazu, odgovor odgovara parovima, izmereni nivoi su jednaki zadatim, 50% odgovora je „da“.
+- Uočeno: na nivou 0 kod 8.F.B.4 raznovrsnost je mala (115 različitih zadataka u matematičkom i 35 u realnom kontekstu od 2.000). Ispravljene su gramatičke greške u scenarijima (scenario štednje zamenjen scenarijom lifta) i uputstvo o znaku prikazuje se samo u realnom kontekstu.
+- Poznati nedostaci: OWL reasoner nije pokrenut, a svojstva sa vrednostima nisu deklarisana kao `owl:DatatypeProperty`. Ograničenja `O_*` u ontologiji su samo opisna; stvarna ograničenja i formula odgovora su u Python modulima. Nepoznata vrednost atributa ne izaziva grešku u modulu.
+
+### Primeri i dokumentacija
+- Dva Jupyter notebooka sa obradom primera korak po korak (8.F.B.4 detaljno, 8.F.A.1 kao jednostavniji primer).
+- Izvoz za 8.F.B.4: zadaci u CSV i JSONL formatu i kolone Q-matice.
+- Dokument sa dijagramima: kako se iz grafa pravi šablon, kako ga Reasoning Gym koristi i podela posla između autora šablona, našeg koda i biblioteke.

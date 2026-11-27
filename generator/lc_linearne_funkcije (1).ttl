@@ -1,0 +1,97 @@
+# Generator zadataka iz ontologije kompetencija (Reasoning Gym)
+
+Prototip sa dva šablona. Šabloni su opisani u ontologiji, čitaju se SPARQL upitima i registruju kao Reasoning Gym dataseti sa kurikulumom.
+
+| Šablon (RG ime) | Kompetencija | Zadatak | Notebook |
+|---|---|---|---|
+| `lf_8fa1_funkcija` | 8.F.A.1 | Da li je relacija (skup parova) funkcija? Odgovor da/ne | `obrada_primera_8FA1.ipynb` (jednostavan primer) |
+| `lf_8fb4_dve_tacke` | 8.F.B.4 | Nagib k i početna vrednost n iz dve tačke | `obrada_primera.ipynb` (detaljan primer) |
+
+## Struktura
+
+| Putanja | Sadržaj |
+|---|---|
+| `ontologija/lc_linearne_funkcije.ttl` | Graf kompetencija (Learning Commons podgraf, CC BY 4.0) |
+| `ontologija/sabloni.ttl` | Rečnik šablona i šabloni `sab:T_8FB4_dve_tacke` i `sab:T_8FA1_funkcija` |
+| `ontologija/oblici.ttl` | SHACL oblici za šablone |
+| `lfgen/ontologija.py` | SPARQL čitanje onoga što imaju svi šabloni (atributi, pravila, nekompatibilnosti); SHACL provera |
+| `lfgen/registracija.py` | Opšti deo: pravi i registruje RG Config / Curriculum / Dataset iz bilo kog šablona; Q-matica |
+| `lfgen/dve_tacke.py` | Implementacija šablona 8.F.B.4 (tačke, SymPy rešenje, tekst, nivoi, ocena) |
+| `lfgen/provera.py` | Kanonski oblik i ocenjivanje odgovora za 8.F.B.4 |
+| `lfgen/funkcija_ili_ne.py` | Implementacija šablona 8.F.A.1 (parovi, tekst, nivoi, ocena) |
+| `obrada_primera.ipynb`, `obrada_primera_8FA1.ipynb` | Obrada primera, korak po korak, sa rezultatima |
+| `test_generator.py` | 145 testova (pytest) |
+| `izvoz/` | Primer izvoza: 1200 zadataka (CSV, JSONL) i opis kolona Q-matice |
+
+Pokretanje: `pip install reasoning-gym rdflib pyshacl sympy pandas` (Python ≥ 3.11), zatim iz ovog foldera `python -m pytest -q` ili notebook.
+
+```python
+from lfgen import registruj, dataset_za_nivo
+registruj()                                     # čita sabloni.ttl i registruje lf_8fb4_dve_tacke u RG
+ds = dataset_za_nivo("lf_8fb4_dve_tacke", nivo=2, size=10, seed=0,
+                     kontekst="realni", reprezentacija="tabela", trazi="oba")
+z = ds[0]; z["question"], z["answer"], z["metadata"]["kompetencije"], z["metadata"]["difficulty"]
+```
+
+## Kako Reasoning Gym pravi zadatak
+
+- Dataset se registruje sa tri klase: `register_dataset(name, dataset_cls, config_cls, curriculum_cls)`.
+- **Config** (dataclass) drži parametre generisanja i `validate()`.
+- **Dataset** (`ProceduralDataset`) u `__getitem__(idx)` pravi zadatak iz `Random(seed + idx)` i vraća `question`, `answer`, `metadata`; `score_answer` ocenjuje odgovor.
+- **Curriculum** (`BaseCurriculum`) ima atribute (`ScalarAttributeDefinition`); svaki atribut je lista vrednosti po nivoima i menja jedno polje Config-a. Nivo se postavlja **po atributu**; `"*"` u `CurriculumAttributeConfig` postavlja sve atribute na isti nivo.
+- RG **nema pojam kompetencije**: zadatak zna samo ime svog dataseta i parametre u `metadata["difficulty"]`.
+
+## Kako je dodata veza sa kompetencijom
+
+Šablon u ontologiji ima **atribute kompetencije** (za 8.F.B.4: kontekst, reprezentacija, tražena veličina; za 8.F.A.1: prikaz) i **pravila**. Pravilo ima uslove (`sab:uslov`: atribut ima jednu od navedenih vrednosti) i veštinu iz grafa (`sab:meri`); važi kada su ispunjeni svi uslovi. Generator upisuje veštine svih važećih pravila u `metadata["kompetencije"]`, a `q_matrica()` od njih pravi Q-maticu. SHACL proverava da svako pravilo meri veštinu koja podržava standard šablona i da uslovi koriste dozvoljene vrednosti; registracija proverava da svaka kombinacija vrednosti ima bar jedno pravilo.
+
+## Definicija težine (strukturna)
+
+**Težina zadatka je vektor nivoa atributa težine šablona.** Svaki atribut je strukturno svojstvo zadatka, definisan u ontologiji sa nivoima i obrazloženjem, i postaje atribut RG kurikuluma. Kao jedan broj koristi se zbir nivoa.
+
+8.F.A.1:
+
+| Atribut težine | Nivo 0 | Nivo 1 | Nivo 2 |
+|---|---|---|---|
+| `zamka` | funkcija: sve različito; nije: ponovljeni x jedan do drugog | funkcija: isti y za dva x; nije: ponovljeni x razdvojeni | funkcija: isti par dvaput; nije: ponovljeni x razdvojeni i isti y za dva x |
+| `broj_parova` | 3 | 5 | 7 |
+
+Odgovor (da/ne) bira se pola-pola i nije atribut težine.
+
+8.F.B.4:
+
+| Atribut težine | Nivo 0 | Nivo 1 | Nivo 2 | Nivo 3 |
+|---|---|---|---|---|
+| `vrsta_nagiba` | pozitivan ceo | negativan ceo | pozitivan razlomak | negativan razlomak |
+| `polozaj_tacaka` | prva tačka je (0, n) | x se razlikuju za 1 | x se razlikuju za ≥ 2, rastući redosled | prva tačka ima veći x |
+| `opseg` (max \|x\|, \|y\|) | ≤ 6 | ≤ 10 | ≤ 20 | ≤ 50 |
+
+- Nivo se može izračunati iz samog zadatka (`nivoi_iz_svojstava`), pa i za zadatke koji nisu iz ovog generatora. Generator na nivou L pravi samo zadatke čija su svojstva tačno nivoa L.
+- **Pravilo razdvajanja:** svojstvo koje dodaje veštinu iz grafa kompetencija je atribut kompetencije (menja red Q-matice); ostala su atributi težine. Razlomljen nagib traži rad sa razlomcima, ali ta veština nije u podgrafu, pa je atribut težine.
+- Nekompatibilni nivoi su zapisani u ontologiji (`sab:Nekompatibilnost`): razlomljen nagib i x koji se razlikuju za 1. Takav Config se odbija pri validaciji.
+
+## Rezultati provere
+
+- 8.F.A.1: za oba prikaza i sva tri nivoa (po 500 zadataka) odgovor se slaže sa svojstvima parova, nivo iz svojstava jednak je zadatom, udeo odgovora „da“ je 0,5, a skoro svi zadaci su različiti.
+- 8.F.B.4: 67.200 zadataka (sve 672 dozvoljene kombinacije nivoa i kompetencije × 100): odgovor jednak nezavisnom rešenju (SymPy `linsolve`), nivo iz svojstava jednak zadatom, `score_answer` 1 za tačan i 0 za pogrešan odgovor, u realnom kontekstu nema negativnih vrednosti.
+- `score_answer` prihvata `k = …, n = …`, decimale, decimalni zarez, znak `−` i oblik `y = kx + n`; uzima poslednji odgovor u tekstu.
+- Broj različitih parova tačaka u 2000 zadataka: nivo 0 — 115 (matematički) i 35 (realni); nivo 1 — 926 i 260; nivoi 2 i 3 — skoro svi različiti.
+
+## Ograničenja
+
+- Težina je strukturna hipoteza; redosled nivoa nije proveren odgovorima modela ili učenika.
+- Nivo 0 ima mali broj različitih zadataka.
+- Ograničenja su u ontologiji imenovana i opisana, a proverava ih Python kod (`dve_tacke.uzorkuj`). Ontologija sadrži šta se meri, atribute i nivoe težine, nekompatibilnosti i formulacije.
+- Formulacije su na srpskom; veštine iz Learning Commons su na engleskom.
+
+## Dodavanje novog šablona
+
+1. U `sabloni.ttl` dodati `sab:Sablon` sa atributima težine (nivoi + obrazloženje), atributima kompetencije, pravilima (`sab:uslov` + `sab:meri`) i tekstovima.
+2. Ako nijedan postojeći modul ne odgovara, dodati modul u `lfgen/` sa četiri funkcije i upisati ga u `IMPLEMENTACIJE` u `registracija.py`:
+   - `procitaj_tekstove(g, iri)`: čita tekstove šablona iz ontologije;
+   - `napravi(rng, config, sablon, tekstovi)`: vraća `question`, `answer`, `podaci`, `svojstva`;
+   - `nivoi_iz_svojstava(svojstva, sablon)`: nivo svakog atributa težine;
+   - `oceni(odgovor, entry)`: 1.0 ili 0.0.
+3. Pokrenuti SHACL proveru (`proveri_shacl`) i testove.
+
+`funkcija_ili_ne.py` (oko 150 linija) je najkraći primer takvog modula.
