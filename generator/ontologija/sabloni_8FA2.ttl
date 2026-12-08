@@ -1,0 +1,48 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: 8.F.A.2, poređenje dve funkcije date na različite načine
+#################################################################
+
+sab:T_8FA2_poredjenje a sab:Sablon ;
+    rdfs:label "Poređenje stope promene ili početne vrednosti dve linearne funkcije"@sr ;
+    sab:rgIme "lf_8fa2_poredjenje" ;
+    sab:standard lf:std_8_F_A_2 ;
+    sab:implementacija "poredjenje_funkcija" ;
+    sab:atributTezine sab:A_8FA2_pitanje , sab:A_8FA2_razlika ;
+    sab:atributKompetencije sab:K_8FA2_prikazi ;
+    sab:pravilo sab:R_8FA2 ;
+    sab:tekst
+        [ sab:kljuc "jednacina" ; sab:sadrzaj "Funkcija {ime} data je jednačinom {jednacina}." ] ,
+        [ sab:kljuc "tabela" ; sab:sadrzaj "Funkcija {ime} data je tabelom:\n\n{tabela}" ] ,
+        [ sab:kljuc "opis" ; sab:sadrzaj "Funkcija {ime}: za x = 0 vrednost je {n}, a kada se x poveća za 1, vrednost se {promena} za {k}." ] ,
+        [ sab:kljuc "grafik" ; sab:sadrzaj "Grafik funkcije {ime} je prava koja prolazi kroz tačke {tacke}." ] ,
+        [ sab:kljuc "raste" ; sab:sadrzaj "poveća" ] ,
+        [ sab:kljuc "opada" ; sab:sadrzaj "smanji" ] ,
+        [ sab:kljuc "pitanje_stopa" ; sab:sadrzaj "Koja funkcija ima veću stopu promene (nagib)?" ] ,
+        [ sab:kljuc "pitanje_pocetna" ; sab:sadrzaj "Koja funkcija ima veću početnu vrednost (vrednost za x = 0)?" ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Odgovori sa: A ili B." ] .
+
+sab:A_8FA2_pitanje a sab:AtributTezine ;
+    rdfs:label "Šta se poredi"@sr ;
+    sab:imePolja "pitanje" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Početna vrednost se iz jednačine i opisa čita direktno, a stopa promene se iz tabele i tačaka mora izračunati. Kada funkcija sa većom stopom ima manju početnu vrednost, učenik koji poredi vrednosti umesto promena bira pogrešnu funkciju (zabuna između nagiba i vrednosti, Leinhardt et al. 1990)."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "pocetna" ; rdfs:label "poredi se početna vrednost"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "stopa" ; rdfs:label "poredi se stopa promene; veća stopa ide uz veću početnu vrednost"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "stopa_suprotno" ; rdfs:label "poredi se stopa promene; veća stopa ide uz manju početnu vrednost"@sr ] .
+
+sab:A_8FA2_razlika a sab:AtributTezine ;
+    rdfs:label "Razlika poređenih vrednosti"@sr ;
+    sab:imePolja "razlika" ; sab:tipVrednosti "string" ; sab:redosled 2 ;
+    sab:obrazlozenje "Mala razlika (1/2) ne može se proceniti napamet i traži tačno računanje sa decimalnim brojevima."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "velika" ; rdfs:label "razlika je bar 1"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "mala" ; rdfs:label "razlika je 1/2"@sr ] .
+
+sab:K_8FA2_prikazi a sab:AtributKompetencije ;
+    sab:imePolja "prikazi" ; sab:dozvoljeno "jednacina_tabela" , "opis_grafik" , "tabela_opis" ; sab:podrazumevano "jednacina_tabela" .
+
+sab:R_8FA2 a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FA2_prikazi ; sab:vrednost "jednacina_tabela" , "opis_grafik" , "tabela_opis" ] ;
+    sab:meri lf:lc_74b65cd2-9ddc-5362-a276-2d6dfa20b0bd .   # Compare properties of two functions each represented in a different way

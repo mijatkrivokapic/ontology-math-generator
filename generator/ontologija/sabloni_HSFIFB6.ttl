@@ -1,0 +1,59 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: HSF-IF.B.6, prosečna brzina promene na intervalu
+#################################################################
+
+sab:T_HSFIFB6_prosecna_promena a sab:Sablon ;
+    rdfs:label "Prosečna brzina promene funkcije na intervalu"@sr ;
+    sab:rgIme "lf_hsfifb6_prosecna_promena" ;
+    sab:standard lf:std_HSF_IF_B_6 ;
+    sab:implementacija "prosecna_promena" ;
+    sab:atributTezine sab:A_HSFIFB6_vrsta_funkcije , sab:A_HSFIFB6_rezultat ;
+    sab:atributKompetencije sab:K_HSFIFB6_prikaz ;
+    sab:pravilo sab:R_HSFIFB6_racun , sab:R_HSFIFB6_grafik , sab:R_HSFIFB6_kontekst ;
+    sab:situacija sab:S_temperatura , sab:S_lopta ;
+    sab:tekst
+        [ sab:kljuc "formula" ; sab:sadrzaj "Funkcija je data formulom {formula}." ] ,
+        [ sab:kljuc "tabela" ; sab:sadrzaj "Funkcija f data je tabelom:\n\n{tabela}" ] ,
+        [ sab:kljuc "grafik" ; sab:sadrzaj "Na grafiku funkcije f mogu se očitati tačke {tacke}." ] ,
+        [ sab:kljuc "pitanje" ; sab:sadrzaj "Kolika je prosečna brzina promene funkcije f na intervalu od x = {p} do x = {q}?" ] ,
+        [ sab:kljuc "pitanje_tumacenje" ; sab:sadrzaj "Koja tvrdnja tačno opisuje prosečnu brzinu promene od x = {p} do x = {q}?" ] ,
+        [ sab:kljuc "tumacenje" ; sab:sadrzaj "Od x = {p} do x = {q} {imeY} je u proseku {promena} za {v} {jedY} po {jedX}." ] ,
+        [ sab:kljuc "vrednost" ; sab:sadrzaj "Za x = {q} {imeY} iznosi {v} {jedY}." ] ,
+        [ sab:kljuc "rasla" ; sab:sadrzaj "rasla" ] ,
+        [ sab:kljuc "opadala" ; sab:sadrzaj "opadala" ] ,
+        [ sab:kljuc "uputstvo_broj" ; sab:sadrzaj "Napiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b." ] ,
+        [ sab:kljuc "uputstvo_slovo" ; sab:sadrzaj "Odgovori slovom tačne ponude." ] .
+
+sab:A_HSFIFB6_vrsta_funkcije a sab:AtributTezine ;
+    rdfs:label "Vrsta funkcije"@sr ;
+    sab:imePolja "vrsta_funkcije" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Kod linearne funkcije prosečna brzina promene ne zavisi od intervala; kod kvadratne i kubne zavisi, pa učenik koji uzme nagib između bilo koje dve susedne tačke ili samo promenu y greši. Viši stepen povećava i računanje vrednosti."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "linearna" ; rdfs:label "linearna funkcija"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "kvadratna" ; rdfs:label "kvadratna funkcija"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "kubna" ; rdfs:label "kubna funkcija"@sr ] .
+
+sab:A_HSFIFB6_rezultat a sab:AtributTezine ;
+    rdfs:label "Vrsta rezultata"@sr ;
+    sab:imePolja "rezultat" ; sab:tipVrednosti "string" ; sab:redosled 2 ;
+    sab:obrazlozenje "Kada se promena y ne deli tačno dužinom intervala, rezultat je razlomak i greška \"promena y umesto količnika\" se ne može prikriti zaokruživanjem."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "ceo" ; rdfs:label "prosečna brzina promene je ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "razlomak" ; rdfs:label "prosečna brzina promene nije ceo broj"@sr ] .
+
+sab:K_HSFIFB6_prikaz a sab:AtributKompetencije ;
+    sab:imePolja "prikaz" ; sab:dozvoljeno "formula" , "tabela" , "grafik" , "kontekst" ; sab:podrazumevano "formula" .
+
+sab:R_HSFIFB6_racun a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFIFB6_prikaz ; sab:vrednost "formula" , "tabela" ] ;
+    sab:meri lf:lc_da9534b0-d837-5e37-ae66-d506a2231d78 .   # Calculate the average rate of change ... presented symbolically or in a table
+
+sab:R_HSFIFB6_grafik a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFIFB6_prikaz ; sab:vrednost "grafik" ] ;
+    sab:meri lf:lc_ec373d80-fbd7-58c3-b8c2-d71abefa9039 .   # Estimate the average rate of change ... from the function's graph
+
+sab:R_HSFIFB6_kontekst a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFIFB6_prikaz ; sab:vrednost "kontekst" ] ;
+    sab:meri lf:lc_5409556b-2f94-54b7-8d77-4ce5d3e86e27 .   # Interpret, in context, the average rate of change ...

@@ -1,0 +1,93 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: HSF-LE.A.2, konstrukcija linearne funkcije
+# Ključevi teksta: m_<dato> (matematički kontekst) i r_<dato> (realni kontekst).
+#################################################################
+
+sab:T_HSFLEA2_konstrukcija a sab:Sablon ;
+    rdfs:label "Konstrukcija linearne funkcije iz datih podataka"@sr ;
+    sab:rgIme "lf_hsflea2_konstrukcija" ;
+    sab:standard lf:std_HSF_LE_A_2 ;
+    sab:implementacija "konstrukcija" ;
+    sab:atributTezine sab:A_HSFLEA2_brojevi , sab:A_HSFLEA2_opseg ;
+    sab:atributKompetencije sab:K_HSFLEA2_kontekst , sab:K_HSFLEA2_dato ;
+    sab:pravilo sab:R_HSFLEA2_matematicki , sab:R_HSFLEA2_grafik , sab:R_HSFLEA2_horizontalna ,
+                sab:R_HSFLEA2_tacka_nagib , sab:R_HSFLEA2_vertikalna , sab:R_HSFLEA2_dve_tacke , sab:R_HSFLEA2_opste ;
+    sab:situacija sab:S_taksi_cena , sab:S_bazen , sab:S_rezervoar_voda , sab:S_sveca_visina , sab:S_baterija ;
+    sab:tekst
+        [ sab:kljuc "m_dve_tacke" ; sab:sadrzaj "Prava prolazi kroz tačke {tacke}." ] ,
+        [ sab:kljuc "m_tacka_nagib" ; sab:sadrzaj "Prava ima nagib {k} i prolazi kroz tačku {tacka}." ] ,
+        [ sab:kljuc "m_niz" ; sab:sadrzaj "Dat je aritmetički niz {a1}, {a2}, {a3}, {a4}, … Neka je y x-ti član niza (prvi član ima x = 1)." ] ,
+        [ sab:kljuc "m_grafik" ; sab:sadrzaj "Na grafiku linearne funkcije, u kvadratnoj mreži, označene su tačke {tacke} kroz koje prolazi prava." ] ,
+        [ sab:kljuc "m_horizontalna" ; sab:sadrzaj "Prava je paralelna x-osi i prolazi kroz tačku {tacka}." ] ,
+        [ sab:kljuc "m_vertikalna" ; sab:sadrzaj "Prava je paralelna y-osi i prolazi kroz tačku {tacka}." ] ,
+        [ sab:kljuc "r_dve_tacke" ; sab:sadrzaj "{uvod} Kada je {imeX} {x1} {jedX}, {imeY} iznosi {y1} {jedY}, a kada je {imeX} {x2} {jedX}, {imeY} iznosi {y2} {jedY}. Neka je x {imeX} (u {jedX}), a y {imeY} (u {jedY})." ] ,
+        [ sab:kljuc "r_tacka_nagib" ; sab:sadrzaj "{uvod} {ImeY} se {promena} za {k} {jedY} po {jedX}. Kada je {imeX} {x1} {jedX}, {imeY} iznosi {y1} {jedY}. Neka je x {imeX} (u {jedX}), a y {imeY} (u {jedY})." ] ,
+        [ sab:kljuc "r_niz" ; sab:sadrzaj "Biljka raste ravnomerno. Na kraju 1. nedelje visoka je {a1} cm, na kraju 2. nedelje {a2} cm, na kraju 3. nedelje {a3} cm, a na kraju 4. nedelje {a4} cm. Neka je y visina biljke (u cm) na kraju x-te nedelje." ] ,
+        [ sab:kljuc "r_grafik" ; sab:sadrzaj "{uvod} Na grafiku ove veze, gde je x {imeX} (u {jedX}), a y {imeY} (u {jedY}), označene su tačke {tacke}." ] ,
+        [ sab:kljuc "r_horizontalna" ; sab:sadrzaj "Članarina u teretani iznosi {c} EUR mesečno, bez obzira na to koliko puta se dolazi. Neka je x broj dolazaka u mesecu, a y mesečni iznos članarine (u EUR)." ] ,
+        [ sab:kljuc "r_vertikalna" ; sab:sadrzaj "Na planu grada ulica ide tačno u pravcu sever–jug i prolazi kroz tačke {tacke}. Koordinate su u stotinama metara; x-osa je usmerena ka istoku, a y-osa ka severu." ] ,
+        [ sab:kljuc "poveca" ; sab:sadrzaj "povećava" ] ,
+        [ sab:kljuc "smanji" ; sab:sadrzaj "smanjuje" ] ,
+        [ sab:kljuc "pitanje" ; sab:sadrzaj "Napiši jednačinu prave koja opisuje ovu vezu." ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Napiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b." ] .
+
+sab:A_HSFLEA2_brojevi a sab:AtributTezine ;
+    rdfs:label "Vrsta koeficijenata"@sr ;
+    sab:imePolja "brojevi" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Kada nagib ili odsečak nisu celi brojevi, odgovor traži rad sa razlomcima i ne može se proveriti napamet na celobrojnoj mreži."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "celi" ; rdfs:label "nagib i odsečak (ili konstanta prave) su celi brojevi"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "razlomci" ; rdfs:label "nagib, odsečak ili konstanta prave nije ceo broj"@sr ] .
+
+sab:A_HSFLEA2_opseg a sab:AtributTezine ;
+    rdfs:label "Veličina brojeva"@sr ;
+    sab:imePolja "opseg" ; sab:tipVrednosti "integer" ; sab:redosled 2 ;
+    sab:obrazlozenje "Veći brojevi povećavaju računski deo zadatka, a ne menjaju potrebne veštine."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 10 ; rdfs:label "svi prikazani brojevi ≤ 10"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 30 ; rdfs:label "najveći prikazani broj između 11 i 30"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 100 ; rdfs:label "najveći prikazani broj između 31 i 100"@sr ] .
+
+sab:K_HSFLEA2_kontekst a sab:AtributKompetencije ;
+    sab:imePolja "kontekst" ; sab:dozvoljeno "matematicki" , "realni" ; sab:podrazumevano "matematicki" .
+
+sab:K_HSFLEA2_dato a sab:AtributKompetencije ;
+    sab:imePolja "dato" ;
+    sab:dozvoljeno "dve_tacke" , "tacka_nagib" , "niz" , "grafik" , "horizontalna" , "vertikalna" ;
+    sab:podrazumevano "dve_tacke" .
+
+sab:R_HSFLEA2_matematicki a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "matematicki" ] ;
+    sab:meri lf:lc_35102d70-6aea-505b-85c7-fdff4ceb58af .   # Construct a linear function for a mathematical context ...
+
+sab:R_HSFLEA2_grafik a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_HSFLEA2_dato ; sab:vrednost "grafik" ] ;
+    sab:meri lf:lc_0481241f-0379-5894-af6e-94c154b5c75c .   # ... real-world context given a graph of the relationship
+
+sab:R_HSFLEA2_horizontalna a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_HSFLEA2_dato ; sab:vrednost "horizontalna" ] ;
+    sab:meri lf:lc_292473be-87e5-56b0-b12f-1c7d1f4c22f5 .   # ... real-world context that can be modeled with a horizontal line
+
+sab:R_HSFLEA2_tacka_nagib a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_HSFLEA2_dato ; sab:vrednost "tacka_nagib" ] ;
+    sab:meri lf:lc_31441479-cfd2-5fe3-8bee-9c0bfd8c6157 .   # ... real-world context given the slope of the line and a point
+
+sab:R_HSFLEA2_vertikalna a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_HSFLEA2_dato ; sab:vrednost "vertikalna" ] ;
+    sab:meri lf:lc_b175a42f-27b6-525a-b33a-6e518abb2c73 .   # ... real-world context that can be modeled with a vertical line
+
+sab:R_HSFLEA2_dve_tacke a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_HSFLEA2_dato ; sab:vrednost "dve_tacke" ] ;
+    sab:meri lf:lc_b1c76477-8b9c-5600-a773-80d468f1828b .   # ... real-world context given two sets of integer coordinates
+
+sab:R_HSFLEA2_opste a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA2_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_HSFLEA2_dato ; sab:vrednost "dve_tacke" , "niz" , "grafik" ] ;
+    sab:meri lf:lc_f206886c-6628-5dbd-a241-acc362587b88 .   # ... real-world context given an arithmetic sequence, a graph, a description ... or two input-output pairs

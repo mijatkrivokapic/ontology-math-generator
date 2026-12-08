@@ -1,0 +1,62 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: 8.F.B.5, kvalitativni opis grafika i izbor grafika prema opisu
+#################################################################
+
+sab:T_8FB5_kvalitativno a sab:Sablon ;
+    rdfs:label "Kvalitativni opis grafika funkcije i izbor grafika prema opisu"@sr ;
+    sab:rgIme "lf_8fb5_kvalitativno" ;
+    sab:standard lf:std_8_F_B_5 ;
+    sab:implementacija "kvalitativno" ;
+    sab:atributTezine sab:A_8FB5_broj_delova , sab:A_8FB5_slicnost ;
+    sab:atributKompetencije sab:K_8FB5_zadatak ;
+    sab:pravilo sab:R_8FB5_opis , sab:R_8FB5_izbor ;
+    sab:tekst
+        [ sab:kljuc "grafik" ; sab:sadrzaj "Grafik funkcije je izlomljena linija koja redom spaja tačke {tacke}." ] ,
+        [ sab:kljuc "pitanje_opis" ; sab:sadrzaj "Kako se menja vrednost y od x = {a} do x = {b}?" ] ,
+        [ sab:kljuc "pitanje_izbor" ; sab:sadrzaj "Koji grafik odgovara ovom opisu? Svaki grafik je izlomljena linija koja redom spaja navedene tačke." ] ,
+        [ sab:kljuc "izbor_uvod" ; sab:sadrzaj "Na horizontalnoj osi grafika je vreme." ] ,
+        [ sab:kljuc "subjekt_y" ; sab:sadrzaj "Vrednost y" ] ,
+        [ sab:kljuc "subjekt_temperatura" ; sab:sadrzaj "Temperatura vazduha" ] ,
+        [ sab:kljuc "subjekt_kada" ; sab:sadrzaj "Količina vode u kadi" ] ,
+        [ sab:kljuc "subjekt_brzina" ; sab:sadrzaj "Brzina automobila" ] ,
+        [ sab:kljuc "subjekt_prodavnica" ; sab:sadrzaj "Broj ljudi u prodavnici" ] ,
+        [ sab:kljuc "raste" ; sab:sadrzaj "raste" ] ,
+        [ sab:kljuc "opada" ; sab:sadrzaj "opada" ] ,
+        [ sab:kljuc "konstantna" ; sab:sadrzaj "se ne menja" ] ,
+        [ sab:kljuc "opis_1" ; sab:sadrzaj "{a}." ] ,
+        [ sab:kljuc "opis_2" ; sab:sadrzaj "prvo {a}, a zatim {b}." ] ,
+        [ sab:kljuc "opis_3" ; sab:sadrzaj "prvo {a}, zatim {b}, a na kraju {c}." ] ,
+        [ sab:kljuc "opis_4" ; sab:sadrzaj "prvo {a}, zatim {b}, pa {c}, a na kraju {d}." ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Odgovori slovom tačne ponude." ] .
+
+sab:A_8FB5_broj_delova a sab:AtributTezine ;
+    rdfs:label "Broj delova grafika"@sr ;
+    sab:imePolja "broj_delova" ; sab:tipVrednosti "integer" ; sab:redosled 1 ;
+    sab:obrazlozenje "Svaki deo izlomljene linije je jedno ponašanje (raste, opada, ne menja se); više delova znači duži opis koji treba uskladiti sa grafikom."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 2 ; rdfs:label "2 dela"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 3 ; rdfs:label "3 dela"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 4 ; rdfs:label "4 dela"@sr ] .
+
+sab:A_8FB5_slicnost a sab:AtributTezine ;
+    rdfs:label "Sličnost ponuda"@sr ;
+    sab:imePolja "slicnost" ; sab:tipVrednosti "string" ; sab:redosled 2 ;
+    sab:obrazlozenje "Kada se netačna ponuda razlikuje od tačne u samo jednom delu (ili opisuje dva dela redom), učenik mora da proveri ceo tok; česta je greška čitanja grafika kao slike situacije umesto promene veličine."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "razliciti" ;
+               rdfs:label "opis jednog dela; netačni grafici se razlikuju u bar dva dela"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "slicni" ;
+               rdfs:label "opis dva uzastopna dela; bar jedan netačan grafik se razlikuje u samo jednom delu"@sr ] .
+
+sab:K_8FB5_zadatak a sab:AtributKompetencije ;
+    sab:imePolja "zadatak" ; sab:dozvoljeno "opis_grafika" , "izbor_grafika" ; sab:podrazumevano "opis_grafika" .
+
+sab:R_8FB5_opis a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FB5_zadatak ; sab:vrednost "opis_grafika" ] ;
+    sab:meri lf:lc_13cc406a-cb0c-5917-9440-9be51de9017f .   # Qualitatively describe the relationship ... by analyzing the graph
+
+sab:R_8FB5_izbor a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FB5_zadatak ; sab:vrednost "izbor_grafika" ] ;
+    sab:meri lf:lc_f0af8f05-3a5f-5ea0-a04b-f29e2ae8e2a9 .   # Sketch ... a graph that exhibits particular qualitative features (proverljiv oblik: izbor grafika)

@@ -1,0 +1,54 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: HSF-LE.A.1.b, promena stalnom stopom
+# Ključevi opisa: lin_<nivo>_* (stalna stopa) i nelin_<nivo>_* (nije stalna stopa).
+#################################################################
+
+sab:T_HSFLEA1b_konstantna_stopa a sab:Sablon ;
+    rdfs:label "Da li se veličina menja stalnom stopom"@sr ;
+    sab:rgIme "lf_hsflea1b_konstantna_stopa" ;
+    sab:standard lf:std_HSF_LE_A_1_b ;
+    sab:implementacija "konstantna_stopa" ;
+    sab:atributTezine sab:A_HSFLEA1b_zamka ;
+    sab:atributKompetencije sab:K_HSFLEA1b_prikaz ;
+    sab:pravilo sab:R_HSFLEA1b ;
+    sab:tekst
+        [ sab:kljuc "lin_0_stednja" ; sab:sadrzaj "Na štednom računu je {a} EUR. Svakog meseca se na račun uplati još {d} EUR." ] ,
+        [ sab:kljuc "lin_0_bazen" ; sab:sadrzaj "U bazenu je {a} m³ vode. Svakog sata se u njega ulije još {d} m³." ] ,
+        [ sab:kljuc "lin_0_biljka" ; sab:sadrzaj "Biljka je visoka {a} mm i svake nedelje poraste za još {d} mm." ] ,
+        [ sab:kljuc "nelin_0_bakterije" ; sab:sadrzaj "U posudi je na početku {a} bakterija. Broj bakterija se svakog sata udvostruči." ] ,
+        [ sab:kljuc "nelin_0_glasina" ; sab:sadrzaj "Prvog dana vest zna {a} ljudi. Svakog sledećeg dana broj ljudi koji znaju vest se utrostruči." ] ,
+        [ sab:kljuc "nelin_0_lokvanj" ; sab:sadrzaj "Lokvanji prekrivaju {a} m² jezera, a svake nedelje se prekrivena površina udvostruči." ] ,
+        [ sab:kljuc "lin_1_prosta_kamata" ; sab:sadrzaj "Na računu je {a} EUR. Svake godine banka doda kamatu od {p}% početnog iznosa (prosta kamata)." ] ,
+        [ sab:kljuc "lin_1_karta" ; sab:sadrzaj "Cena karte je {a} din i svake godine poskupi za {p}% prvobitne cene." ] ,
+        [ sab:kljuc "nelin_1_slozena_kamata" ; sab:sadrzaj "Na računu je {a} EUR. Svake godine banka doda kamatu od {p}% iznosa koji je tada na računu (složena kamata)." ] ,
+        [ sab:kljuc "nelin_1_stanovnici" ; sab:sadrzaj "Grad ima {a} hiljada stanovnika, a broj stanovnika svake godine poraste za {p}% u odnosu na prethodnu godinu." ] ,
+        [ sab:kljuc "lin_2_rezervoar" ; sab:sadrzaj "U rezervoaru je {a} l vode. Svakih 15 minuta iz njega istekne {d} l. Posmatra se količina vode u rezervoaru." ] ,
+        [ sab:kljuc "lin_2_taksimetar" ; sab:sadrzaj "Na početku vožnje taksimetar pokazuje {d} EUR, a posle svakih pređenih 10 km pokazuje još {d} EUR više. Posmatra se iznos na taksimetru." ] ,
+        [ sab:kljuc "nelin_2_trkac" ; sab:sadrzaj "Trkač prvog dana pretrči {d} km, a svakog sledećeg dana pretrči 1 km više nego prethodnog dana. Posmatra se ukupno pretrčan put." ] ,
+        [ sab:kljuc "nelin_2_kasica" ; sab:sadrzaj "Prvog dana se u kasicu stavi {d} din, drugog dana {d2} din, trećeg dana {d3} din i tako dalje, svakog dana 10 din više nego prethodnog. Posmatra se ukupan iznos u kasici." ] ,
+        [ sab:kljuc "tabela" ; sab:sadrzaj "Vrednosti veličine y u zavisnosti od x date su tabelom:\n\n{tabela}" ] ,
+        [ sab:kljuc "pitanje_opis" ; sab:sadrzaj "Da li se posmatrana veličina menja stalnom stopom, odnosno za isti iznos u svakom intervalu iste dužine?" ] ,
+        [ sab:kljuc "pitanje_tabela" ; sab:sadrzaj "Da li se y menja stalnom stopom u odnosu na x, odnosno za isti iznos po jedinici x?" ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Odgovori sa: da ili ne." ] .
+
+sab:A_HSFLEA1b_zamka a sab:AtributTezine ;
+    rdfs:label "Zamka u situaciji"@sr ;
+    sab:imePolja "zamka" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Opis: razlika između dodavanja stalnog iznosa i umnožavanja je očigledna, a procenat početnog i procenat trenutnog iznosa razlikuju se samo u jednoj reči; stopa zadata na drugom intervalu ili rastući priraštaji traže pažljivo čitanje. Tabela: umnožavanje se vidi odmah, kvadratni rast i opadanje traže računanje razlika, a neravnomerni koraci x prikrivaju stalnu stopu (Eedi: \"Assumes that values in a table are consecutive\")."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "ocigledna" ;
+               rdfs:label "opis: stalni iznos ili umnožavanje; tabela: ravnomerni x, rast stalnim iznosom ili umnožavanjem"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "procenat" ;
+               rdfs:label "opis: procenat početnog ili trenutnog iznosa; tabela: ravnomerni x, opadanje stalnim iznosom ili kvadratni rast"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "skrivena" ;
+               rdfs:label "opis: stopa zadata na drugom intervalu ili rastući priraštaji; tabela: neravnomerni x"@sr ] .
+
+sab:K_HSFLEA1b_prikaz a sab:AtributKompetencije ;
+    sab:imePolja "prikaz" ; sab:dozvoljeno "opis" , "tabela" ; sab:podrazumevano "opis" .
+
+sab:R_HSFLEA1b a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFLEA1b_prikaz ; sab:vrednost "opis" , "tabela" ] ;
+    sab:meri lf:lc_646e93bc-23b5-57bc-9e03-b7ae4f4ef83c .   # Describe situations where one quantity changes at a constant rate per unit interval

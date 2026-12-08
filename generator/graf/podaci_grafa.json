@@ -1,0 +1,3219 @@
+{
+ "standardi": [
+  {
+   "id": "7.G.A.1",
+   "razred": "7",
+   "jezgro": false,
+   "opis": "Solve problems involving scale drawings of geometric figures, including computing actual lengths and areas from a scale drawing and reproducing a scale drawing at a different scale.",
+   "uuid": "6b9c342f-d7cc-11e8-824f-0242ac160002",
+   "nivo": 0,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "7.RP.A.2",
+   "razred": "7",
+   "jezgro": false,
+   "opis": "Recognize and represent proportional relationships between quantities.",
+   "uuid": "6b9d7951-d7cc-11e8-824f-0242ac160002",
+   "nivo": 0,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "8.EE.B.5",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Graph proportional relationships, interpreting the unit rate as the slope of the graph. Compare two different proportional relationships represented in different ways.",
+   "uuid": "6b9f8362-d7cc-11e8-824f-0242ac160002",
+   "nivo": 1,
+   "vestine": [
+    "lc_fbbff3cd-ef58-5383-ab5a-94c445fcd933",
+    "lc_0edaa02c-0e8e-5b84-a494-665b641dba4b",
+    "lc_c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_8eeb5_proporcionalnost"
+   ]
+  },
+  {
+   "id": "8.EE.B.6",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Use similar triangles to explain why the slope m is the same between any two distinct points on a non-vertical line in the coordinate plane; derive the equation y = mx for a line through the origin and the equation y = mx + b for a line intercepting the vertical axis at b.",
+   "uuid": "6b9fff6f-d7cc-11e8-824f-0242ac160002",
+   "nivo": 1,
+   "vestine": [
+    "lc_650c0c11-6bac-5dfd-b42b-93aef8079aef",
+    "lc_3e7febf4-233b-564a-8db2-a612fc5e3de5",
+    "lc_c931c413-a900-5840-9634-597c5ba0dfdc"
+   ],
+   "miskoncepcije": [
+    {
+     "opis": "Believes subtracting a positive number from a negative number makes the answer less negative",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    },
+    {
+     "opis": "Believes a downward line has a positive gradient",
+     "izvor": "Eedi; matched construct: Know that the hypotenuses of two similar right triangles constructed along the same line will share the same slope"
+    },
+    {
+     "opis": "Believes that the y intercept is (0, y) where y is any y coordinate on the line",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    },
+    {
+     "opis": "Believes the y intercept is given by the difference between the y coordinates of any two points on the line",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    },
+    {
+     "opis": "Believes that the y intercept is where the y coordinate is 0",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    },
+    {
+     "opis": "Believes gradient = change in x/change in y",
+     "izvor": "Eedi; matched construct: Know that the hypotenuses of two similar right triangles constructed along the same line will share the same slope"
+    },
+    {
+     "opis": "Believes an upward line has a negative gradient",
+     "izvor": "Eedi; matched construct: Know that the hypotenuses of two similar right triangles constructed along the same line will share the same slope"
+    },
+    {
+     "opis": "Thinks the scale factor is the gradient when using similar triangles",
+     "izvor": "Eedi; matched construct: Know that the hypotenuses of two similar right triangles constructed along the same line will share the same slope"
+    },
+    {
+     "opis": "Believes gradient = change in x",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    },
+    {
+     "opis": "Believes gradient = change in y",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    },
+    {
+     "opis": "Believes similar triangles have different slopes",
+     "izvor": "Eedi; matched construct: Know that the hypotenuses of two similar right triangles constructed along the same line will share the same slope"
+    },
+    {
+     "opis": "Believes the gradient of corresponding sides in similar triangles is multiplied by the scale factor",
+     "izvor": "Eedi; matched construct: Know that the hypotenuses of two similar right triangles constructed along the same line will share the same slope"
+    },
+    {
+     "opis": "When finding the gradient from 2 points, believes they use absolute values of the changes in x and y, so all gradients are positive",
+     "izvor": "Eedi; matched construct: Work out the equation of a line given two points on the line, one of which is the y-intercept"
+    }
+   ],
+   "sabloni": [
+    "lf_8eeb6_jednacina_prave"
+   ]
+  },
+  {
+   "id": "8.F.A.1",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Understand that a function is a rule that assigns to each input exactly one output. The graph of a function is the set of ordered pairs consisting of an input and the corresponding output.",
+   "uuid": "6b9c4367-d7cc-11e8-824f-0242ac160002",
+   "nivo": 1,
+   "vestine": [
+    "lc_f50b9fed-bce3-5365-a39c-188686c9b2c1",
+    "lc_d37fc186-0516-5779-9949-4b14f28cafa2"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_8fa1_funkcija"
+   ]
+  },
+  {
+   "id": "8.F.A.2",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Compare properties of two functions each represented in a different way (algebraically, graphically, numerically in tables, or by verbal descriptions).",
+   "uuid": "6b9d816d-d7cc-11e8-824f-0242ac160002",
+   "nivo": 2,
+   "vestine": [
+    "lc_74b65cd2-9ddc-5362-a276-2d6dfa20b0bd"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_8fa2_poredjenje"
+   ]
+  },
+  {
+   "id": "8.F.A.3",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Interpret the equation y = mx + b as defining a linear function, whose graph is a straight line; give examples of functions that are not linear.",
+   "uuid": "6b9e5396-d7cc-11e8-824f-0242ac160002",
+   "nivo": 3,
+   "vestine": [
+    "lc_646a03d8-7880-5331-8ac5-ab4912d891ca",
+    "lc_19cec163-412b-5bb2-bddf-f54d76cbd37a",
+    "lc_469afc42-3bc5-5b32-b937-e05b8bdcbd2e"
+   ],
+   "miskoncepcije": [
+    {
+     "opis": "Believes that terms can be combined regardless of their variables or indices, including constants",
+     "izvor": "Eedi; matched construct: Express a function machine as a linear equation"
+    },
+    {
+     "opis": "Thinks the fraction bar only goes under the constant even when the whole expression needs dividing",
+     "izvor": "Eedi; matched construct: Express a function machine as a linear equation"
+    },
+    {
+     "opis": "When using a function machine, confuses the input and the output",
+     "izvor": "Eedi; matched construct: Express a function machine as a linear equation"
+    }
+   ],
+   "sabloni": [
+    "lf_8fa3_linearnost"
+   ]
+  },
+  {
+   "id": "8.F.B.4",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Construct a function to model a linear relationship between two quantities. Determine the rate of change and initial value of the function from a description of a relationship or from two (x, y) values, including reading these from a table or from a graph. Interpret the rate of change and initial value of a linear function in terms of the situation it models, and in terms of its graph or a table of values.",
+   "uuid": "6b9ef36a-d7cc-11e8-824f-0242ac160002",
+   "nivo": 4,
+   "vestine": [
+    "lc_5f3a9252-5252-54ed-9c00-f4c910b3b9a4",
+    "lc_411f2a23-973d-5338-9a16-93f6c252b221",
+    "lc_443d082c-df90-5586-8d15-fc375f4a8b4f",
+    "lc_c8e759d8-4ed5-597d-a8ae-6a20147a354d",
+    "lc_e1ce9802-e05b-541d-ae86-641087a49faf",
+    "lc_1944c542-6fe1-5883-beee-d6fe87cc5e7f",
+    "lc_c6f0747b-6ee8-5e35-95d9-d25d8f5debc6",
+    "lc_dd4d95c3-4e5b-511f-b490-f0bf52638e99",
+    "lc_6c340f89-4534-5ed4-acee-bb1e959071d4",
+    "lc_b2a9431b-e28d-5c7c-8a46-e0012eef91b8",
+    "lc_dab9e9b0-faa3-5080-9f2e-ac82c0ba0346"
+   ],
+   "miskoncepcije": [
+    {
+     "opis": "Believes the rate of change represents the initial fixed value in a linear relationship",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented in a table or graph"
+    },
+    {
+     "opis": "Confuses variable and fixed expenses",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented with a verbal description"
+    },
+    {
+     "opis": "Believes the initial fixed value on a graph is the highest value on the y-axis",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented in a table or graph"
+    },
+    {
+     "opis": "Confuses original and additional amounts in proportion problems",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented in a table or graph"
+    },
+    {
+     "opis": "Confuses the slope with the initial value on a graph",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented in a table or graph"
+    },
+    {
+     "opis": "Thinks the 'initial fixed value' on a graph is at x=1",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented in a table or graph"
+    },
+    {
+     "opis": "Assumes that values in a table are consecutive",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented in a table or graph"
+    },
+    {
+     "opis": "Thinks pages read per day equals total pages",
+     "izvor": "Eedi; matched construct: Determine the initial value of a function from a real life context presented with a verbal description"
+    }
+   ],
+   "sabloni": [
+    "lf_8fb4_dve_tacke",
+    "lf_8fb4_tumacenje"
+   ]
+  },
+  {
+   "id": "8.F.B.5",
+   "razred": "8",
+   "jezgro": true,
+   "opis": "Describe qualitatively the functional relationship between two quantities by analyzing a graph. Sketch a graph that exhibits the qualitative features of a function that has been described verbally.",
+   "uuid": "6b9f86d5-d7cc-11e8-824f-0242ac160002",
+   "nivo": 4,
+   "vestine": [
+    "lc_13cc406a-cb0c-5917-9440-9be51de9017f",
+    "lc_f0af8f05-3a5f-5ea0-a04b-f29e2ae8e2a9"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_8fb5_kvalitativno"
+   ]
+  },
+  {
+   "id": "8.G.A.5",
+   "razred": "8",
+   "jezgro": false,
+   "opis": "Use informal arguments to establish facts about the angle sum and exterior angle of triangles, about the angles created when parallel lines are cut by a transversal, and the angle-angle criterion for similarity of triangles.",
+   "uuid": "6b9f89a0-d7cc-11e8-824f-0242ac160002",
+   "nivo": 0,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSA-CED.A.2",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Create equations in two or more variables to represent relationships between quantities; graph equations on coordinate axes with labels and scales.",
+   "uuid": "6b9d8f41-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSF-BF.A.1.a",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Determine an explicit expression, a recursive process, or steps for calculation from a context.",
+   "uuid": "6ba15907-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSF-BF.A.2",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Write arithmetic and geometric sequences both recursively and with an explicit formula, use them to model situations, and translate between the two forms.",
+   "uuid": "6b9d974a-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSF-IF.A.1",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Understand that a function from one set (domain) to another (range) assigns to each element of the domain exactly one element of the range; function notation f(x).",
+   "uuid": "6b9c6130-d7cc-11e8-824f-0242ac160002",
+   "nivo": 0,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSF-IF.B.6",
+   "razred": "HS",
+   "jezgro": true,
+   "opis": "Calculate and interpret the average rate of change of a function (presented symbolically or as a table) over a specified interval. Estimate the rate of change from a graph.",
+   "uuid": "6ba00b75-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [
+    "lc_da9534b0-d837-5e37-ae66-d506a2231d78",
+    "lc_ec373d80-fbd7-58c3-b8c2-d71abefa9039",
+    "lc_5409556b-2f94-54b7-8d77-4ce5d3e86e27"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_hsfifb6_prosecna_promena"
+   ]
+  },
+  {
+   "id": "HSF-IF.C.7.a",
+   "razred": "HS",
+   "jezgro": true,
+   "opis": "Graph linear and quadratic functions and show intercepts, maxima, and minima.",
+   "uuid": "6ba16016-d7cc-11e8-824f-0242ac160002",
+   "nivo": 1,
+   "vestine": [
+    "lc_5ee603c3-6430-5a02-92ef-bc00f7cb1a6d",
+    "lc_67ef0ce9-3dbe-53c0-ac19-9baa91cba7bd"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_hsfifc7a_preseci"
+   ]
+  },
+  {
+   "id": "HSF-LE.A.1",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Distinguish between situations that can be modeled with linear functions and with exponential functions.",
+   "uuid": "6b9c644f-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSF-LE.A.1.b",
+   "razred": "HS",
+   "jezgro": true,
+   "opis": "Recognize situations in which one quantity changes at a constant rate per unit interval relative to another.",
+   "uuid": "6ba1e7bb-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [
+    "lc_646e93bc-23b5-57bc-9e03-b7ae4f4ef83c"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_hsflea1b_konstantna_stopa"
+   ]
+  },
+  {
+   "id": "HSF-LE.A.2",
+   "razred": "HS",
+   "jezgro": true,
+   "opis": "Construct linear and exponential functions, including arithmetic and geometric sequences, given a graph, a description of a relationship, or two input-output pairs (include reading these from a table).",
+   "uuid": "6b9d9ca7-d7cc-11e8-824f-0242ac160002",
+   "nivo": 6,
+   "vestine": [
+    "lc_35102d70-6aea-505b-85c7-fdff4ceb58af",
+    "lc_0481241f-0379-5894-af6e-94c154b5c75c",
+    "lc_f206886c-6628-5dbd-a241-acc362587b88",
+    "lc_31441479-cfd2-5fe3-8bee-9c0bfd8c6157",
+    "lc_b1c76477-8b9c-5600-a773-80d468f1828b",
+    "lc_292473be-87e5-56b0-b12f-1c7d1f4c22f5",
+    "lc_b175a42f-27b6-525a-b33a-6e518abb2c73"
+   ],
+   "miskoncepcije": [],
+   "sabloni": [
+    "lf_hsflea2_konstrukcija"
+   ]
+  },
+  {
+   "id": "HSF-LE.B.5",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Interpret the parameters in a linear or exponential function in terms of a context.",
+   "uuid": "6b9f97c6-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  },
+  {
+   "id": "HSS-ID.C.7",
+   "razred": "HS",
+   "jezgro": false,
+   "opis": "Interpret the slope (rate of change) and the intercept (constant term) of a linear model in the context of the data.",
+   "uuid": "6ba08773-d7cc-11e8-824f-0242ac160002",
+   "nivo": 5,
+   "vestine": [],
+   "miskoncepcije": [],
+   "sabloni": []
+  }
+ ],
+ "vestine": [
+  {
+   "id": "lc_da9534b0-d837-5e37-ae66-d506a2231d78",
+   "uuid": "da9534b0-d837-5e37-ae66-d506a2231d78",
+   "opis": "Calculate the average rate of change over a specified interval of a function presented symbolically or in a table",
+   "standard": "HSF-IF.B.6"
+  },
+  {
+   "id": "lc_74b65cd2-9ddc-5362-a276-2d6dfa20b0bd",
+   "uuid": "74b65cd2-9ddc-5362-a276-2d6dfa20b0bd",
+   "opis": "Compare properties of two functions each represented in a different way",
+   "standard": "8.F.A.2"
+  },
+  {
+   "id": "lc_fbbff3cd-ef58-5383-ab5a-94c445fcd933",
+   "uuid": "fbbff3cd-ef58-5383-ab5a-94c445fcd933",
+   "opis": "Compare two proportional relationships represented in different ways",
+   "standard": "8.EE.B.5"
+  },
+  {
+   "id": "lc_35102d70-6aea-505b-85c7-fdff4ceb58af",
+   "uuid": "35102d70-6aea-505b-85c7-fdff4ceb58af",
+   "opis": "Construct a linear function for a mathematical context given an arithmetic sequence, a graph, a description of a relationship, or two input-output pairs (include reading these from a table)",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_0481241f-0379-5894-af6e-94c154b5c75c",
+   "uuid": "0481241f-0379-5894-af6e-94c154b5c75c",
+   "opis": "Construct a linear function for a real-world context given a graph of the relationship",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_f206886c-6628-5dbd-a241-acc362587b88",
+   "uuid": "f206886c-6628-5dbd-a241-acc362587b88",
+   "opis": "Construct a linear function for a real-world context given an arithmetic sequence, a graph, a description of a relationship, or two input-output pairs (include reading these from a table)",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_31441479-cfd2-5fe3-8bee-9c0bfd8c6157",
+   "uuid": "31441479-cfd2-5fe3-8bee-9c0bfd8c6157",
+   "opis": "Construct a linear function for a real-world context given the slope of the line and a point",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_b1c76477-8b9c-5600-a773-80d468f1828b",
+   "uuid": "b1c76477-8b9c-5600-a773-80d468f1828b",
+   "opis": "Construct a linear function for a real-world context given two sets of integer coordinates",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_292473be-87e5-56b0-b12f-1c7d1f4c22f5",
+   "uuid": "292473be-87e5-56b0-b12f-1c7d1f4c22f5",
+   "opis": "Construct a linear function for a real-world context that can be modeled with a horizontal line",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_b175a42f-27b6-525a-b33a-6e518abb2c73",
+   "uuid": "b175a42f-27b6-525a-b33a-6e518abb2c73",
+   "opis": "Construct a linear function for a real-world context that can be modeled with a vertical line",
+   "standard": "HSF-LE.A.2"
+  },
+  {
+   "id": "lc_646e93bc-23b5-57bc-9e03-b7ae4f4ef83c",
+   "uuid": "646e93bc-23b5-57bc-9e03-b7ae4f4ef83c",
+   "opis": "Describe situations where one quantity changes at a constant rate per unit interval as compared to another",
+   "standard": "HSF-LE.A.1.b"
+  },
+  {
+   "id": "lc_5f3a9252-5252-54ed-9c00-f4c910b3b9a4",
+   "uuid": "5f3a9252-5252-54ed-9c00-f4c910b3b9a4",
+   "opis": "Determine the initial value of a function from a mathematical context presented in a table or graph",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_411f2a23-973d-5338-9a16-93f6c252b221",
+   "uuid": "411f2a23-973d-5338-9a16-93f6c252b221",
+   "opis": "Determine the initial value of a function from a mathematical context presented with a verbal description",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_443d082c-df90-5586-8d15-fc375f4a8b4f",
+   "uuid": "443d082c-df90-5586-8d15-fc375f4a8b4f",
+   "opis": "Determine the initial value of a function from a real-world context presented in a table or graph",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_c8e759d8-4ed5-597d-a8ae-6a20147a354d",
+   "uuid": "c8e759d8-4ed5-597d-a8ae-6a20147a354d",
+   "opis": "Determine the initial value of a function from a real-world context presented with a verbal description",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_e1ce9802-e05b-541d-ae86-641087a49faf",
+   "uuid": "e1ce9802-e05b-541d-ae86-641087a49faf",
+   "opis": "Determine the rate of change of a function from a mathematical context presented in a table or graph",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_1944c542-6fe1-5883-beee-d6fe87cc5e7f",
+   "uuid": "1944c542-6fe1-5883-beee-d6fe87cc5e7f",
+   "opis": "Determine the rate of change of a function from a mathematical context presented with a verbal description",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_c6f0747b-6ee8-5e35-95d9-d25d8f5debc6",
+   "uuid": "c6f0747b-6ee8-5e35-95d9-d25d8f5debc6",
+   "opis": "Determine the rate of change of a function from a real-world context presented in a table or graph",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_dd4d95c3-4e5b-511f-b490-f0bf52638e99",
+   "uuid": "dd4d95c3-4e5b-511f-b490-f0bf52638e99",
+   "opis": "Determine the rate of change of a function from a real-world context presented with a verbal description",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_ec373d80-fbd7-58c3-b8c2-d71abefa9039",
+   "uuid": "ec373d80-fbd7-58c3-b8c2-d71abefa9039",
+   "opis": "Estimate the average rate of change over a specified interval of a function from the function's graph",
+   "standard": "HSF-IF.B.6"
+  },
+  {
+   "id": "lc_5ee603c3-6430-5a02-92ef-bc00f7cb1a6d",
+   "uuid": "5ee603c3-6430-5a02-92ef-bc00f7cb1a6d",
+   "opis": "Graph linear functions from mathematical contexts, showing intercepts",
+   "standard": "HSF-IF.C.7.a"
+  },
+  {
+   "id": "lc_67ef0ce9-3dbe-53c0-ac19-9baa91cba7bd",
+   "uuid": "67ef0ce9-3dbe-53c0-ac19-9baa91cba7bd",
+   "opis": "Graph linear functions from real-world contexts, showing intercepts",
+   "standard": "HSF-IF.C.7.a"
+  },
+  {
+   "id": "lc_0edaa02c-0e8e-5b84-a494-665b641dba4b",
+   "uuid": "0edaa02c-0e8e-5b84-a494-665b641dba4b",
+   "opis": "Graph proportional relationships",
+   "standard": "8.EE.B.5"
+  },
+  {
+   "id": "lc_f50b9fed-bce3-5365-a39c-188686c9b2c1",
+   "uuid": "f50b9fed-bce3-5365-a39c-188686c9b2c1",
+   "opis": "Identify a relationship as a function if it assigns exactly one output to every input",
+   "standard": "8.F.A.1"
+  },
+  {
+   "id": "lc_d37fc186-0516-5779-9949-4b14f28cafa2",
+   "uuid": "d37fc186-0516-5779-9949-4b14f28cafa2",
+   "opis": "Identify a relationship as a function if its graph is the set of ordered pairs, (x, y), consisting of an input, x, and its corresponding output, y",
+   "standard": "8.F.A.1"
+  },
+  {
+   "id": "lc_646a03d8-7880-5331-8ac5-ab4912d891ca",
+   "uuid": "646a03d8-7880-5331-8ac5-ab4912d891ca",
+   "opis": "Identify the equation y = mx + b as representing a linear function",
+   "standard": "8.F.A.3"
+  },
+  {
+   "id": "lc_19cec163-412b-5bb2-bddf-f54d76cbd37a",
+   "uuid": "19cec163-412b-5bb2-bddf-f54d76cbd37a",
+   "opis": "Identify the graph of a line as representing a linear function",
+   "standard": "8.F.A.3"
+  },
+  {
+   "id": "lc_6c340f89-4534-5ed4-acee-bb1e959071d4",
+   "uuid": "6c340f89-4534-5ed4-acee-bb1e959071d4",
+   "opis": "Interpret the initial value of a linear function in the context of the situation it models",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_b2a9431b-e28d-5c7c-8a46-e0012eef91b8",
+   "uuid": "b2a9431b-e28d-5c7c-8a46-e0012eef91b8",
+   "opis": "Interpret the rate of change of a linear function in the context of the situation it models",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797",
+   "uuid": "c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797",
+   "opis": "Interpret the slope of the graph of a proportional relationship as the unit rate",
+   "standard": "8.EE.B.5"
+  },
+  {
+   "id": "lc_5409556b-2f94-54b7-8d77-4ce5d3e86e27",
+   "uuid": "5409556b-2f94-54b7-8d77-4ce5d3e86e27",
+   "opis": "Interpret, in context, the average rate of change of a function over a specified interval",
+   "standard": "HSF-IF.B.6"
+  },
+  {
+   "id": "lc_dab9e9b0-faa3-5080-9f2e-ac82c0ba0346",
+   "uuid": "dab9e9b0-faa3-5080-9f2e-ac82c0ba0346",
+   "opis": "Model a linear relationship between two quantities with a function",
+   "standard": "8.F.B.4"
+  },
+  {
+   "id": "lc_13cc406a-cb0c-5917-9440-9be51de9017f",
+   "uuid": "13cc406a-cb0c-5917-9440-9be51de9017f",
+   "opis": "Qualitatively describe the relationship between two quantities by analyzing the graph of a function that relates the two quantities",
+   "standard": "8.F.B.5"
+  },
+  {
+   "id": "lc_469afc42-3bc5-5b32-b937-e05b8bdcbd2e",
+   "uuid": "469afc42-3bc5-5b32-b937-e05b8bdcbd2e",
+   "opis": "Recognize and give examples of functions that are (or are not) linear",
+   "standard": "8.F.A.3"
+  },
+  {
+   "id": "lc_f0af8f05-3a5f-5ea0-a04b-f29e2ae8e2a9",
+   "uuid": "f0af8f05-3a5f-5ea0-a04b-f29e2ae8e2a9",
+   "opis": "Sketch by hand a graph that exhibits particular qualitative features that are described verbally",
+   "standard": "8.F.B.5"
+  },
+  {
+   "id": "lc_650c0c11-6bac-5dfd-b42b-93aef8079aef",
+   "uuid": "650c0c11-6bac-5dfd-b42b-93aef8079aef",
+   "opis": "Use similar triangles to explain why the slope of a line graphed on the coordinate plane is consistent",
+   "standard": "8.EE.B.6"
+  },
+  {
+   "id": "lc_3e7febf4-233b-564a-8db2-a612fc5e3de5",
+   "uuid": "3e7febf4-233b-564a-8db2-a612fc5e3de5",
+   "opis": "Write the equation y = mx + b for a line graphed not through the origin",
+   "standard": "8.EE.B.6"
+  },
+  {
+   "id": "lc_c931c413-a900-5840-9634-597c5ba0dfdc",
+   "uuid": "c931c413-a900-5840-9634-597c5ba0dfdc",
+   "opis": "Write the equation y = mx for a line graphed through the origin",
+   "standard": "8.EE.B.6"
+  }
+ ],
+ "sabloni": [
+  {
+   "id": "lf_8eeb5_proporcionalnost",
+   "iri": "T_8EEB5_proporcionalnost",
+   "opis": "Proporcionalna veza: grafik, jedinična stopa i poređenje",
+   "standard": "8.EE.B.5",
+   "implementacija": "proporcionalnost",
+   "tezina": [
+    {
+     "ime": "stopa",
+     "opis": "Vrsta jedinične stope",
+     "obrazlozenje": "Necela stopa traži deljenje sa ostatkom i rad sa decimalnim brojevima ili razlomcima; učenici često računaju x/y umesto y/x kada količnik nije ceo broj. Rad sa razlomcima nije veština ovog podgrafa, pa ne menja red Q-matice.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "ceo",
+       "opis": "stopa je ceo broj"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "decimalan",
+       "opis": "stopa je decimalan broj (npr. 2,5)"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "razlomak",
+       "opis": "stopa je razlomak bez konačnog decimalnog zapisa (npr. 4/3)"
+      }
+     ]
+    },
+    {
+     "ime": "opseg",
+     "opis": "Veličina brojeva",
+     "obrazlozenje": "Veći brojevi povećavaju računski deo zadatka, a ne menjaju potrebne veštine.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "10",
+       "opis": "svi brojevi ≤ 10"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "50",
+       "opis": "najveći broj između 11 i 50"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "200",
+       "opis": "najveći broj između 51 i 200"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "zadatak",
+     "vrednosti": [
+      "grafik",
+      "poredjenje",
+      "stopa"
+     ],
+     "podrazumevano": "stopa"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_8EEB5_grafik",
+     "vestina": "lc_0edaa02c-0e8e-5b84-a494-665b641dba4b",
+     "uslovi": {
+      "zadatak": [
+       "grafik"
+      ]
+     },
+     "primer": {
+      "pitanje": "Štampač štampa stalnom brzinom. Neka je x vreme (u min), a y broj odštampanih stranica (u stranica); y je proporcionalno sa x. Za 30 min broj odštampanih stranica iznosi 15 stranica.\n\nKoja od sledećih tačaka leži na grafiku ove veze?\n\nA) (22, 23/2)\nB) (22, 11)\nC) (11, 22)\nD) (22, 45/2)\n\nOdgovori slovom tačne ponude.",
+      "odgovor": "B",
+      "nivoi": {
+       "stopa": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "0edaa02c-0e8e-5b84-a494-665b641dba4b"
+      ],
+      "komp": {
+       "zadatak": "grafik"
+      }
+     }
+    },
+    {
+     "iri": "R_8EEB5_poredjenje",
+     "vestina": "lc_fbbff3cd-ef58-5383-ab5a-94c445fcd933",
+     "uslovi": {
+      "zadatak": [
+       "poredjenje"
+      ]
+     },
+     "primer": {
+      "pitanje": "Štampač štampa stalnom brzinom. Neka je x vreme (u min), a y broj odštampanih stranica (u stranica); y je proporcionalno sa x.\n\nVeza A data je tabelom:\n\n| x (min) | y (stranica) |\n|---|---|\n| 12 | 6 |\n| 28 | 14 |\n| 34 | 17 |\n\nVeza B data je jednačinom y = 5,25x.\n\nKoja veza ima veću jediničnu stopu, A ili B?\nOdgovori sa: A ili B.",
+      "odgovor": "B",
+      "nivoi": {
+       "stopa": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "fbbff3cd-ef58-5383-ab5a-94c445fcd933"
+      ],
+      "komp": {
+       "zadatak": "poredjenje"
+      }
+     }
+    },
+    {
+     "iri": "R_8EEB5_stopa",
+     "vestina": "lc_c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797",
+     "uslovi": {
+      "zadatak": [
+       "stopa"
+      ]
+     },
+     "primer": {
+      "pitanje": "Štampač štampa stalnom brzinom. Neka je x vreme (u min), a y broj odštampanih stranica (u stranica); y je proporcionalno sa x. Grafik ove veze je prava kroz koordinatni početak i tačku (22, 11).\n\nKolika je jedinična stopa, odnosno nagib grafika, u stranica po min?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+      "odgovor": "1/2",
+      "nivoi": {
+       "stopa": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797"
+      ],
+      "komp": {
+       "zadatak": "stopa"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [
+    {
+     "kljuc": "kisa",
+     "uvod": "Kiša pada ravnomerno."
+    },
+    {
+     "kljuc": "slavina",
+     "uvod": "Iz slavine ravnomerno teče voda."
+    },
+    {
+     "kljuc": "stampac",
+     "uvod": "Štampač štampa stalnom brzinom."
+    }
+   ],
+   "broj_kombinacija": 3,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Kiša pada ravnomerno. Neka je x vreme (u h), a y količina padavina (u mm); y je proporcionalno sa x. Grafik ove veze je prava kroz koordinatni početak i tačku (1, 7).\n\nKolika je jedinična stopa, odnosno nagib grafika, u mm po h?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+     "odgovor": "7",
+     "nivoi": {
+      "stopa": 0,
+      "opseg": 0
+     },
+     "kompetencije": [
+      "c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797"
+     ],
+     "komp": {
+      "zadatak": "stopa"
+     }
+    },
+    {
+     "pitanje": "Kiša pada ravnomerno. Neka je x vreme (u h), a y količina padavina (u mm); y je proporcionalno sa x. Grafik ove veze je prava kroz koordinatni početak i tačku (28, 49).\n\nKolika je jedinična stopa, odnosno nagib grafika, u mm po h?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+     "odgovor": "7/4",
+     "nivoi": {
+      "stopa": 1,
+      "opseg": 1
+     },
+     "kompetencije": [
+      "c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797"
+     ],
+     "komp": {
+      "zadatak": "stopa"
+     }
+    },
+    {
+     "pitanje": "Kiša pada ravnomerno. Neka je x vreme (u h), a y količina padavina (u mm); y je proporcionalno sa x. Grafik ove veze je prava kroz koordinatni početak i tačku (112, 80).\n\nKolika je jedinična stopa, odnosno nagib grafika, u mm po h?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+     "odgovor": "5/7",
+     "nivoi": {
+      "stopa": 2,
+      "opseg": 2
+     },
+     "kompetencije": [
+      "c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797"
+     ],
+     "komp": {
+      "zadatak": "stopa"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8eeb6_jednacina_prave",
+   "iri": "T_8EEB6_jednacina_prave",
+   "opis": "Jednačina prave sa grafika (y = mx, y = mx + b) i slični trouglovi nagiba",
+   "standard": "8.EE.B.6",
+   "implementacija": "jednacina_prave",
+   "tezina": [
+    {
+     "ime": "nagib",
+     "opis": "Vrsta nagiba",
+     "obrazlozenje": "Negativan nagib izaziva grešku znaka (Eedi: \"Believes a downward line has a positive gradient\"); razlomljen nagib traži deljenje promena i rad sa razlomcima.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "ceo_pozitivan",
+       "opis": "pozitivan ceo broj"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "ceo_negativan",
+       "opis": "negativan ceo broj"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "razlomak",
+       "opis": "razlomak, pozitivan ili negativan"
+      }
+     ]
+    },
+    {
+     "ime": "opseg",
+     "opis": "Veličina brojeva",
+     "obrazlozenje": "Veći brojevi povećavaju računski deo zadatka, a ne menjaju potrebne veštine.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "6",
+       "opis": "svi brojevi ≤ 6"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "12",
+       "opis": "najveći broj između 7 i 12"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "30",
+       "opis": "najveći broj između 13 i 30"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "zadatak",
+     "vrednosti": [
+      "kroz_pocetak",
+      "slicni_trouglovi",
+      "van_pocetka"
+     ],
+     "podrazumevano": "van_pocetka"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_8EEB6_kroz_pocetak",
+     "vestina": "lc_c931c413-a900-5840-9634-597c5ba0dfdc",
+     "uslovi": {
+      "zadatak": [
+       "kroz_pocetak"
+      ]
+     },
+     "primer": {
+      "pitanje": "Na grafiku je nacrtana prava koja prolazi kroz koordinatni početak i kroz označenu tačku (-10, 10).\n\nNapiši jednačinu ove prave.\nNapiši odgovor u obliku: y = mx. Razlomak piši kao a/b.",
+      "odgovor": "y = -x",
+      "nivoi": {
+       "nagib": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "c931c413-a900-5840-9634-597c5ba0dfdc"
+      ],
+      "komp": {
+       "zadatak": "kroz_pocetak"
+      }
+     }
+    },
+    {
+     "iri": "R_8EEB6_trouglovi",
+     "vestina": "lc_650c0c11-6bac-5dfd-b42b-93aef8079aef",
+     "uslovi": {
+      "zadatak": [
+       "slicni_trouglovi"
+      ]
+     },
+     "primer": {
+      "pitanje": "Prava na grafiku opada. Ispod nje su nacrtana dva pravougla trougla nagiba: hipotenuza svakog leži na pravoj, a katete su paralelne osama. Prvi trougao ima horizontalnu katetu dužine 2 i vertikalnu katetu dužine 2. Drugi trougao ima horizontalnu katetu dužine 12.\n\nKolika je dužina vertikalne katete drugog trougla?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+      "odgovor": "12",
+      "nivoi": {
+       "nagib": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "650c0c11-6bac-5dfd-b42b-93aef8079aef"
+      ],
+      "komp": {
+       "zadatak": "slicni_trouglovi"
+      }
+     }
+    },
+    {
+     "iri": "R_8EEB6_van_pocetka",
+     "vestina": "lc_3e7febf4-233b-564a-8db2-a612fc5e3de5",
+     "uslovi": {
+      "zadatak": [
+       "van_pocetka"
+      ]
+     },
+     "primer": {
+      "pitanje": "Na grafiku je nacrtana prava koja seče y-osu u tački (0, -10) i prolazi kroz označenu tačku (-10, 0).\n\nNapiši jednačinu ove prave.\nNapiši odgovor u obliku: y = mx + b. Razlomak piši kao a/b.",
+      "odgovor": "y = -x - 10",
+      "nivoi": {
+       "nagib": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "3e7febf4-233b-564a-8db2-a612fc5e3de5"
+      ],
+      "komp": {
+       "zadatak": "van_pocetka"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [],
+   "broj_kombinacija": 3,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Na grafiku je nacrtana prava koja seče y-osu u tački (0, 4) i prolazi kroz označenu tačku (-5, -6).\n\nNapiši jednačinu ove prave.\nNapiši odgovor u obliku: y = mx + b. Razlomak piši kao a/b.",
+     "odgovor": "y = 2x + 4",
+     "nivoi": {
+      "nagib": 0,
+      "opseg": 0
+     },
+     "kompetencije": [
+      "3e7febf4-233b-564a-8db2-a612fc5e3de5"
+     ],
+     "komp": {
+      "zadatak": "van_pocetka"
+     }
+    },
+    {
+     "pitanje": "Na grafiku je nacrtana prava koja seče y-osu u tački (0, -2) i prolazi kroz označenu tačku (-12, 10).\n\nNapiši jednačinu ove prave.\nNapiši odgovor u obliku: y = mx + b. Razlomak piši kao a/b.",
+     "odgovor": "y = -x - 2",
+     "nivoi": {
+      "nagib": 1,
+      "opseg": 1
+     },
+     "kompetencije": [
+      "3e7febf4-233b-564a-8db2-a612fc5e3de5"
+     ],
+     "komp": {
+      "zadatak": "van_pocetka"
+     }
+    },
+    {
+     "pitanje": "Na grafiku je nacrtana prava koja seče y-osu u tački (0, 24) i prolazi kroz označenu tačku (5, 26).\n\nNapiši jednačinu ove prave.\nNapiši odgovor u obliku: y = mx + b. Razlomak piši kao a/b.",
+     "odgovor": "y = 2/5x + 24",
+     "nivoi": {
+      "nagib": 2,
+      "opseg": 2
+     },
+     "kompetencije": [
+      "3e7febf4-233b-564a-8db2-a612fc5e3de5"
+     ],
+     "komp": {
+      "zadatak": "van_pocetka"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8fa1_funkcija",
+   "iri": "T_8FA1_funkcija",
+   "opis": "Da li je relacija funkcija",
+   "standard": "8.F.A.1",
+   "implementacija": "funkcija_ili_ne",
+   "tezina": [
+    {
+     "ime": "zamka",
+     "opis": "Zamka u parovima",
+     "obrazlozenje": "Česte zablude: da funkcija ne sme imati isti izlaz za različite ulaze i da ponovljen ulaz uvek znači da relacija nije funkcija, čak i kada je ponovljen ceo par. Ponovljeni ulazi jedan do drugog lako se uočavaju. Ovo je didaktička pretpostavka; nije preuzeta iz Eedi baze.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "nema_zamke",
+       "opis": "funkcija: svi x i svi y različiti; nije funkcija: ponovljeni x stoje jedan do drugog"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "isti_y",
+       "opis": "funkcija: dva različita x imaju isti y; nije funkcija: ponovljeni x nisu jedan do drugog"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "isti_par",
+       "opis": "funkcija: isti par naveden dvaput; nije funkcija: ponovljeni x razdvojeni i dva različita x imaju isti y"
+      }
+     ]
+    },
+    {
+     "ime": "broj_parova",
+     "opis": "Broj parova",
+     "obrazlozenje": "Više parova znači više poređenja ulaza, pa je ponavljanje teže uočiti.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "3",
+       "opis": "3 para"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "5",
+       "opis": "5 parova"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "7",
+       "opis": "7 parova"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "prikaz",
+     "vrednosti": [
+      "parovi",
+      "tabela"
+     ],
+     "podrazumevano": "tabela"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "F1",
+     "vestina": "lc_f50b9fed-bce3-5365-a39c-188686c9b2c1",
+     "uslovi": {
+      "prikaz": [
+       "tabela"
+      ]
+     },
+     "primer": {
+      "pitanje": "Relacija je data tabelom:\n\n| x | y |\n|---|---|\n| 0 | 2 |\n| 8 | 8 |\n| 2 | 7 |\n| 1 | 4 |\n| 0 | 1 |\n\nDa li je y funkcija od x?\nOdgovori sa: da ili ne.",
+      "odgovor": "ne",
+      "nivoi": {
+       "zamka": 1,
+       "broj_parova": 1
+      },
+      "kompetencije": [
+       "f50b9fed-bce3-5365-a39c-188686c9b2c1"
+      ],
+      "komp": {
+       "prikaz": "tabela"
+      }
+     }
+    },
+    {
+     "iri": "F2",
+     "vestina": "lc_d37fc186-0516-5779-9949-4b14f28cafa2",
+     "uslovi": {
+      "prikaz": [
+       "parovi"
+      ]
+     },
+     "primer": {
+      "pitanje": "Grafik relacije čine tačke (0, 2), (8, 8), (2, 7), (1, 4) i (0, 1).\n\nDa li je y funkcija od x?\nOdgovori sa: da ili ne.",
+      "odgovor": "ne",
+      "nivoi": {
+       "zamka": 1,
+       "broj_parova": 1
+      },
+      "kompetencije": [
+       "d37fc186-0516-5779-9949-4b14f28cafa2"
+      ],
+      "komp": {
+       "prikaz": "parovi"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [],
+   "broj_kombinacija": 2,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Relacija je data tabelom:\n\n| x | y |\n|---|---|\n| 1 | 7 |\n| 4 | 9 |\n| 9 | 8 |\n\nDa li je y funkcija od x?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 0,
+      "broj_parova": 0
+     },
+     "kompetencije": [
+      "f50b9fed-bce3-5365-a39c-188686c9b2c1"
+     ],
+     "komp": {
+      "prikaz": "tabela"
+     }
+    },
+    {
+     "pitanje": "Relacija je data tabelom:\n\n| x | y |\n|---|---|\n| 3 | 9 |\n| 9 | 3 |\n| 6 | 4 |\n| 0 | 3 |\n| 7 | 1 |\n\nDa li je y funkcija od x?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 1,
+      "broj_parova": 1
+     },
+     "kompetencije": [
+      "f50b9fed-bce3-5365-a39c-188686c9b2c1"
+     ],
+     "komp": {
+      "prikaz": "tabela"
+     }
+    },
+    {
+     "pitanje": "Relacija je data tabelom:\n\n| x | y |\n|---|---|\n| 4 | 3 |\n| 5 | 9 |\n| 3 | 8 |\n| 9 | 1 |\n| 3 | 8 |\n| 1 | 6 |\n| 6 | 0 |\n\nDa li je y funkcija od x?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 2,
+      "broj_parova": 2
+     },
+     "kompetencije": [
+      "f50b9fed-bce3-5365-a39c-188686c9b2c1"
+     ],
+     "komp": {
+      "prikaz": "tabela"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8fa2_poredjenje",
+   "iri": "T_8FA2_poredjenje",
+   "opis": "Poređenje stope promene ili početne vrednosti dve linearne funkcije",
+   "standard": "8.F.A.2",
+   "implementacija": "poredjenje_funkcija",
+   "tezina": [
+    {
+     "ime": "pitanje",
+     "opis": "Šta se poredi",
+     "obrazlozenje": "Početna vrednost se iz jednačine i opisa čita direktno, a stopa promene se iz tabele i tačaka mora izračunati. Kada funkcija sa većom stopom ima manju početnu vrednost, učenik koji poredi vrednosti umesto promena bira pogrešnu funkciju (zabuna između nagiba i vrednosti, Leinhardt et al. 1990).",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "pocetna",
+       "opis": "poredi se početna vrednost"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "stopa",
+       "opis": "poredi se stopa promene; veća stopa ide uz veću početnu vrednost"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "stopa_suprotno",
+       "opis": "poredi se stopa promene; veća stopa ide uz manju početnu vrednost"
+      }
+     ]
+    },
+    {
+     "ime": "razlika",
+     "opis": "Razlika poređenih vrednosti",
+     "obrazlozenje": "Mala razlika (1/2) ne može se proceniti napamet i traži tačno računanje sa decimalnim brojevima.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "velika",
+       "opis": "razlika je bar 1"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "mala",
+       "opis": "razlika je 1/2"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "prikazi",
+     "vrednosti": [
+      "jednacina_tabela",
+      "opis_grafik",
+      "tabela_opis"
+     ],
+     "podrazumevano": "jednacina_tabela"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_8FA2",
+     "vestina": "lc_74b65cd2-9ddc-5362-a276-2d6dfa20b0bd",
+     "uslovi": {
+      "prikazi": [
+       "jednacina_tabela",
+       "opis_grafik",
+       "tabela_opis"
+      ]
+     },
+     "primer": {
+      "pitanje": "Funkcija A data je jednačinom y = -4x - 5.\n\nFunkcija B data je tabelom:\n\n| x | y |\n|---|---|\n| 0 | -4,5 |\n| 2 | -11,5 |\n| 4 | -18,5 |\n| 6 | -25,5 |\n\nKoja funkcija ima veću stopu promene (nagib)?\nOdgovori sa: A ili B.",
+      "odgovor": "B",
+      "nivoi": {
+       "pitanje": 1,
+       "razlika": 1
+      },
+      "kompetencije": [
+       "74b65cd2-9ddc-5362-a276-2d6dfa20b0bd"
+      ],
+      "komp": {
+       "prikazi": "jednacina_tabela"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [],
+   "broj_kombinacija": 3,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Funkcija A data je tabelom:\n\n| x | y |\n|---|---|\n| -1 | -1 |\n| 0 | -5 |\n| 1 | -9 |\n| 2 | -13 |\n\nFunkcija B data je jednačinom y = -7x.\n\nKoja funkcija ima veću početnu vrednost (vrednost za x = 0)?\nOdgovori sa: A ili B.",
+     "odgovor": "B",
+     "nivoi": {
+      "pitanje": 0,
+      "razlika": 0
+     },
+     "kompetencije": [
+      "74b65cd2-9ddc-5362-a276-2d6dfa20b0bd"
+     ],
+     "komp": {
+      "prikazi": "jednacina_tabela"
+     }
+    },
+    {
+     "pitanje": "Funkcija A data je tabelom:\n\n| x | y |\n|---|---|\n| 1 | -4 |\n| 2 | -6 |\n| 3 | -8 |\n| 4 | -10 |\n\nFunkcija B data je jednačinom y = -5/2x - 5/2.\n\nKoja funkcija ima veću stopu promene (nagib)?\nOdgovori sa: A ili B.",
+     "odgovor": "A",
+     "nivoi": {
+      "pitanje": 1,
+      "razlika": 1
+     },
+     "kompetencije": [
+      "74b65cd2-9ddc-5362-a276-2d6dfa20b0bd"
+     ],
+     "komp": {
+      "prikazi": "jednacina_tabela"
+     }
+    },
+    {
+     "pitanje": "Funkcija A data je tabelom:\n\n| x | y |\n|---|---|\n| 1 | -4,5 |\n| 2 | -6,5 |\n| 3 | -8,5 |\n| 4 | -10,5 |\n\nFunkcija B data je jednačinom y = -5/2x - 2.\n\nKoja funkcija ima veću stopu promene (nagib)?\nOdgovori sa: A ili B.",
+     "odgovor": "A",
+     "nivoi": {
+      "pitanje": 2,
+      "razlika": 1
+     },
+     "kompetencije": [
+      "74b65cd2-9ddc-5362-a276-2d6dfa20b0bd"
+     ],
+     "komp": {
+      "prikazi": "jednacina_tabela"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8fa3_linearnost",
+   "iri": "T_8FA3_linearnost",
+   "opis": "Prepoznavanje linearne funkcije iz jednačine, grafika ili tabele",
+   "standard": "8.F.A.3",
+   "implementacija": "linearnost",
+   "tezina": [
+    {
+     "ime": "zamka",
+     "opis": "Zamka u prikazu",
+     "obrazlozenje": "Jednačina: implicitni oblik i zagrade sakrivaju stepen promenljive, pa učenik sudi po izgledu (npr. y = x(x + 2) − x² je linearna). Tabela i tačke: kada x nisu ravnomerno raspoređeni, jednake promene y ne znače linearnost i obrnuto (Eedi: \"Assumes that values in a table are consecutive\"); nesortirani x i jedna pomerena vrednost traže proveru svih parova.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "nema",
+       "opis": "jednačina oblika y = ... bez zagrada; tačke sa uzastopnim x"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "oblik",
+       "opis": "jednačina u implicitnom obliku; tačke sa neravnomernim x u rastućem redosledu"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "skrivena",
+       "opis": "jednačina y = ... sa zagradama koje treba srediti; tačke sa nesortiranim x"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "prikaz",
+     "vrednosti": [
+      "grafik",
+      "jednacina",
+      "tabela"
+     ],
+     "podrazumevano": "jednacina"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_8FA3_grafik",
+     "vestina": "lc_19cec163-412b-5bb2-bddf-f54d76cbd37a",
+     "uslovi": {
+      "prikaz": [
+       "grafik"
+      ]
+     },
+     "primer": {
+      "pitanje": "Na grafiku funkcije označene su tačke (-5, -1), (-4, 4), (-1, 9) i (9, 14), i grafik prolazi kroz sve njih.\n\nDa li je ova funkcija linearna, odnosno da li je njen grafik prava?\nOdgovori sa: da ili ne.",
+      "odgovor": "ne",
+      "nivoi": {
+       "zamka": 1
+      },
+      "kompetencije": [
+       "19cec163-412b-5bb2-bddf-f54d76cbd37a"
+      ],
+      "komp": {
+       "prikaz": "grafik"
+      }
+     }
+    },
+    {
+     "iri": "R_8FA3_jednacina",
+     "vestina": "lc_646a03d8-7880-5331-8ac5-ab4912d891ca",
+     "uslovi": {
+      "prikaz": [
+       "jednacina"
+      ]
+     },
+     "primer": {
+      "pitanje": "Funkcija je data jednačinom y - x² = -5.\n\nDa li je ova funkcija linearna, odnosno da li je njen grafik prava?\nOdgovori sa: da ili ne.",
+      "odgovor": "ne",
+      "nivoi": {
+       "zamka": 1
+      },
+      "kompetencije": [
+       "646a03d8-7880-5331-8ac5-ab4912d891ca"
+      ],
+      "komp": {
+       "prikaz": "jednacina"
+      }
+     }
+    },
+    {
+     "iri": "R_8FA3_tabela",
+     "vestina": "lc_469afc42-3bc5-5b32-b937-e05b8bdcbd2e",
+     "uslovi": {
+      "prikaz": [
+       "tabela"
+      ]
+     },
+     "primer": {
+      "pitanje": "Funkcija je data tabelom:\n\n| x | y |\n|---|---|\n| -5 | -1 |\n| -4 | 4 |\n| -1 | 9 |\n| 9 | 14 |\n\nDa li je ova funkcija linearna, odnosno da li je njen grafik prava?\nOdgovori sa: da ili ne.",
+      "odgovor": "ne",
+      "nivoi": {
+       "zamka": 1
+      },
+      "kompetencije": [
+       "469afc42-3bc5-5b32-b937-e05b8bdcbd2e"
+      ],
+      "komp": {
+       "prikaz": "tabela"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [],
+   "broj_kombinacija": 3,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Funkcija je data jednačinom y = -5x - 2.\n\nDa li je ova funkcija linearna, odnosno da li je njen grafik prava?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 0
+     },
+     "kompetencije": [
+      "646a03d8-7880-5331-8ac5-ab4912d891ca"
+     ],
+     "komp": {
+      "prikaz": "jednacina"
+     }
+    },
+    {
+     "pitanje": "Funkcija je data jednačinom -5x + 4y = -2.\n\nDa li je ova funkcija linearna, odnosno da li je njen grafik prava?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 1
+     },
+     "kompetencije": [
+      "646a03d8-7880-5331-8ac5-ab4912d891ca"
+     ],
+     "komp": {
+      "prikaz": "jednacina"
+     }
+    },
+    {
+     "pitanje": "Funkcija je data jednačinom y = x(x - 5) - x².\n\nDa li je ova funkcija linearna, odnosno da li je njen grafik prava?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 2
+     },
+     "kompetencije": [
+      "646a03d8-7880-5331-8ac5-ab4912d891ca"
+     ],
+     "komp": {
+      "prikaz": "jednacina"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8fb4_dve_tacke",
+   "iri": "T_8FB4_dve_tacke",
+   "opis": "Nagib i početna vrednost linearne funkcije iz dve tačke",
+   "standard": "8.F.B.4",
+   "implementacija": "dve_tacke",
+   "tezina": [
+    {
+     "ime": "vrsta_nagiba",
+     "opis": "Vrsta nagiba",
+     "obrazlozenje": "Negativan nagib izaziva grešku znaka (Eedi: \"Believes a downward line has a positive gradient\"); razlomljen nagib traži rad sa razlomcima i deljenje promena (Birgin 2012). Rad sa razlomcima nije veština u podgrafu, pa ne menja red Q-matice.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "ceo_pozitivan",
+       "opis": "pozitivan ceo broj"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "ceo_negativan",
+       "opis": "negativan ceo broj"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "razlomak_pozitivan",
+       "opis": "pozitivan razlomak"
+      },
+      {
+       "indeks": 3,
+       "vrednost": "razlomak_negativan",
+       "opis": "negativan razlomak"
+      }
+     ]
+    },
+    {
+     "ime": "polozaj_tacaka",
+     "opis": "Položaj datih tačaka",
+     "obrazlozenje": "Kada je data tačka (0, n), početna vrednost se čita direktno. Uzastopni x vode ka grešci \"nagib = promena y\" (Eedi: \"Believes gradient = change in y\", \"Assumes that values in a table are consecutive\"). Obrnut redosled tačaka izaziva grešku znaka pri oduzimanju.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "na_y_osi",
+       "opis": "prva tačka je (0, n)"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "uzastopni_x",
+       "opis": "x se razlikuju za 1, nijedna tačka nije na y-osi"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "razmaknuti_x",
+       "opis": "x se razlikuju za bar 2, rastući redosled"
+      },
+      {
+       "indeks": 3,
+       "vrednost": "obrnut_redosled",
+       "opis": "prva navedena tačka ima veći x, razlika bar 2"
+      }
+     ]
+    },
+    {
+     "ime": "opseg",
+     "opis": "Opseg koordinata",
+     "obrazlozenje": "Veće vrednosti povećavaju računski deo zadatka, a ne menjaju potrebne veštine.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "6",
+       "opis": "|x|, |y| ≤ 6"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "10",
+       "opis": "|x|, |y| ≤ 10"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "20",
+       "opis": "|x|, |y| ≤ 20"
+      },
+      {
+       "indeks": 3,
+       "vrednost": "50",
+       "opis": "|x|, |y| ≤ 50"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "kontekst",
+     "vrednosti": [
+      "matematicki",
+      "realni"
+     ],
+     "podrazumevano": "matematicki"
+    },
+    {
+     "ime": "reprezentacija",
+     "vrednosti": [
+      "opis",
+      "tabela"
+     ],
+     "podrazumevano": "tabela"
+    },
+    {
+     "ime": "trazi",
+     "vrednosti": [
+      "nagib",
+      "oba",
+      "pocetna"
+     ],
+     "podrazumevano": "oba"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "P1",
+     "vestina": "lc_e1ce9802-e05b-541d-ae86-641087a49faf",
+     "uslovi": {
+      "kontekst": [
+       "matematicki"
+      ],
+      "reprezentacija": [
+       "tabela"
+      ],
+      "trazi": [
+       "nagib",
+       "oba"
+      ]
+     },
+     "primer": {
+      "pitanje": "Linearna funkcija f(x) = kx + n data je tabelom:\n\n| x | f(x) |\n|---|---|\n| -8 | -8 |\n| -7 | -9 |\n\nOdredi nagib k.\nNapiši odgovor u obliku: k = <broj>. Razlomak piši kao a/b.",
+      "odgovor": "k = -1",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "e1ce9802-e05b-541d-ae86-641087a49faf"
+      ],
+      "komp": {
+       "kontekst": "matematicki",
+       "reprezentacija": "tabela",
+       "trazi": "nagib"
+      }
+     }
+    },
+    {
+     "iri": "P2",
+     "vestina": "lc_5f3a9252-5252-54ed-9c00-f4c910b3b9a4",
+     "uslovi": {
+      "kontekst": [
+       "matematicki"
+      ],
+      "reprezentacija": [
+       "tabela"
+      ],
+      "trazi": [
+       "oba",
+       "pocetna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Linearna funkcija f(x) = kx + n data je tabelom:\n\n| x | f(x) |\n|---|---|\n| -8 | -8 |\n| -7 | -9 |\n\nOdredi nagib k i početnu vrednost n.\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b.",
+      "odgovor": "k = -1, n = -16",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "e1ce9802-e05b-541d-ae86-641087a49faf",
+       "5f3a9252-5252-54ed-9c00-f4c910b3b9a4"
+      ],
+      "komp": {
+       "kontekst": "matematicki",
+       "reprezentacija": "tabela",
+       "trazi": "oba"
+      }
+     }
+    },
+    {
+     "iri": "P3",
+     "vestina": "lc_1944c542-6fe1-5883-beee-d6fe87cc5e7f",
+     "uslovi": {
+      "kontekst": [
+       "matematicki"
+      ],
+      "reprezentacija": [
+       "opis"
+      ],
+      "trazi": [
+       "nagib",
+       "oba"
+      ]
+     },
+     "primer": {
+      "pitanje": "Linearna funkcija f(x) = kx + n za x = -8 ima vrednost -8, a za x = -7 ima vrednost -9.\n\nOdredi nagib k.\nNapiši odgovor u obliku: k = <broj>. Razlomak piši kao a/b.",
+      "odgovor": "k = -1",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "1944c542-6fe1-5883-beee-d6fe87cc5e7f"
+      ],
+      "komp": {
+       "kontekst": "matematicki",
+       "reprezentacija": "opis",
+       "trazi": "nagib"
+      }
+     }
+    },
+    {
+     "iri": "P4",
+     "vestina": "lc_411f2a23-973d-5338-9a16-93f6c252b221",
+     "uslovi": {
+      "kontekst": [
+       "matematicki"
+      ],
+      "reprezentacija": [
+       "opis"
+      ],
+      "trazi": [
+       "oba",
+       "pocetna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Linearna funkcija f(x) = kx + n za x = -8 ima vrednost -8, a za x = -7 ima vrednost -9.\n\nOdredi nagib k i početnu vrednost n.\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b.",
+      "odgovor": "k = -1, n = -16",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "1944c542-6fe1-5883-beee-d6fe87cc5e7f",
+       "411f2a23-973d-5338-9a16-93f6c252b221"
+      ],
+      "komp": {
+       "kontekst": "matematicki",
+       "reprezentacija": "opis",
+       "trazi": "oba"
+      }
+     }
+    },
+    {
+     "iri": "P5",
+     "vestina": "lc_c6f0747b-6ee8-5e35-95d9-d25d8f5debc6",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "reprezentacija": [
+       "tabela"
+      ],
+      "trazi": [
+       "nagib",
+       "oba"
+      ]
+     },
+     "primer": {
+      "pitanje": "Sveća gori ravnomerno. U tabeli je prikazana njena visina u dva trenutka:\n\n| Vreme (h) | Visina sveće (cm) |\n|---|---|\n| 3 | 10 |\n| 4 | 7 |\n\nKolika je stopa promene visine sveće, u centimetrima po satu?\nNapiši odgovor u obliku: k = <broj>. Razlomak piši kao a/b. Ako veličina opada, stopa promene je negativna.",
+      "odgovor": "k = -3",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "c6f0747b-6ee8-5e35-95d9-d25d8f5debc6"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "reprezentacija": "tabela",
+       "trazi": "nagib"
+      }
+     }
+    },
+    {
+     "iri": "P6",
+     "vestina": "lc_443d082c-df90-5586-8d15-fc375f4a8b4f",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "reprezentacija": [
+       "tabela"
+      ],
+      "trazi": [
+       "oba",
+       "pocetna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Sveća gori ravnomerno. U tabeli je prikazana njena visina u dva trenutka:\n\n| Vreme (h) | Visina sveće (cm) |\n|---|---|\n| 3 | 10 |\n| 4 | 7 |\n\nKolika je stopa promene visine sveće (cm po satu) i kolika je bila njena visina na početku?\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b. Ako veličina opada, stopa promene je negativna.",
+      "odgovor": "k = -3, n = 19",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "c6f0747b-6ee8-5e35-95d9-d25d8f5debc6",
+       "443d082c-df90-5586-8d15-fc375f4a8b4f",
+       "dab9e9b0-faa3-5080-9f2e-ac82c0ba0346"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "reprezentacija": "tabela",
+       "trazi": "oba"
+      }
+     }
+    },
+    {
+     "iri": "P7",
+     "vestina": "lc_dd4d95c3-4e5b-511f-b490-f0bf52638e99",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "reprezentacija": [
+       "opis"
+      ],
+      "trazi": [
+       "nagib",
+       "oba"
+      ]
+     },
+     "primer": {
+      "pitanje": "Sveća gori ravnomerno. Posle 3 h visoka je 10 cm, a posle 4 h 7 cm.\n\nKolika je stopa promene visine sveće, u centimetrima po satu?\nNapiši odgovor u obliku: k = <broj>. Razlomak piši kao a/b. Ako veličina opada, stopa promene je negativna.",
+      "odgovor": "k = -3",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "dd4d95c3-4e5b-511f-b490-f0bf52638e99"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "reprezentacija": "opis",
+       "trazi": "nagib"
+      }
+     }
+    },
+    {
+     "iri": "P8",
+     "vestina": "lc_c8e759d8-4ed5-597d-a8ae-6a20147a354d",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "reprezentacija": [
+       "opis"
+      ],
+      "trazi": [
+       "oba",
+       "pocetna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Sveća gori ravnomerno. Posle 3 h visoka je 10 cm, a posle 4 h 7 cm.\n\nKolika je stopa promene visine sveće (cm po satu) i kolika je bila njena visina na početku?\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b. Ako veličina opada, stopa promene je negativna.",
+      "odgovor": "k = -3, n = 19",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "dd4d95c3-4e5b-511f-b490-f0bf52638e99",
+       "c8e759d8-4ed5-597d-a8ae-6a20147a354d",
+       "dab9e9b0-faa3-5080-9f2e-ac82c0ba0346"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "reprezentacija": "opis",
+       "trazi": "oba"
+      }
+     }
+    },
+    {
+     "iri": "P9",
+     "vestina": "lc_dab9e9b0-faa3-5080-9f2e-ac82c0ba0346",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "trazi": [
+       "oba"
+      ]
+     },
+     "primer": {
+      "pitanje": "Sveća gori ravnomerno. Posle 3 h visoka je 10 cm, a posle 4 h 7 cm.\n\nKolika je stopa promene visine sveće (cm po satu) i kolika je bila njena visina na početku?\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b. Ako veličina opada, stopa promene je negativna.",
+      "odgovor": "k = -3, n = 19",
+      "nivoi": {
+       "vrsta_nagiba": 1,
+       "polozaj_tacaka": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "dd4d95c3-4e5b-511f-b490-f0bf52638e99",
+       "c8e759d8-4ed5-597d-a8ae-6a20147a354d",
+       "dab9e9b0-faa3-5080-9f2e-ac82c0ba0346"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "reprezentacija": "opis",
+       "trazi": "oba"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [
+    {
+     "opis": "Ako se x razlikuju za 1, nagib je jednak promeni y i uvek je ceo broj.",
+     "a1": "vrsta_nagiba",
+     "n1": [
+      2,
+      3
+     ],
+     "a2": "polozaj_tacaka",
+     "n2": [
+      1
+     ]
+    }
+   ],
+   "situacije": [],
+   "broj_kombinacija": 12,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Linearna funkcija f(x) = kx + n data je tabelom:\n\n| x | f(x) |\n|---|---|\n| 0 | -5 |\n| 3 | -2 |\n\nOdredi nagib k i početnu vrednost n.\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b.",
+     "odgovor": "k = 1, n = -5",
+     "nivoi": {
+      "vrsta_nagiba": 0,
+      "polozaj_tacaka": 0,
+      "opseg": 0
+     },
+     "kompetencije": [
+      "e1ce9802-e05b-541d-ae86-641087a49faf",
+      "5f3a9252-5252-54ed-9c00-f4c910b3b9a4"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "reprezentacija": "tabela",
+      "trazi": "oba"
+     }
+    },
+    {
+     "pitanje": "Linearna funkcija f(x) = kx + n data je tabelom:\n\n| x | f(x) |\n|---|---|\n| 8 | -8 |\n| 9 | -10 |\n\nOdredi nagib k i početnu vrednost n.\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b.",
+     "odgovor": "k = -2, n = 8",
+     "nivoi": {
+      "vrsta_nagiba": 1,
+      "polozaj_tacaka": 1,
+      "opseg": 1
+     },
+     "kompetencije": [
+      "e1ce9802-e05b-541d-ae86-641087a49faf",
+      "5f3a9252-5252-54ed-9c00-f4c910b3b9a4"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "reprezentacija": "tabela",
+      "trazi": "oba"
+     }
+    },
+    {
+     "pitanje": "Linearna funkcija f(x) = kx + n data je tabelom:\n\n| x | f(x) |\n|---|---|\n| -20 | 4 |\n| 4 | 12 |\n\nOdredi nagib k i početnu vrednost n.\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b.",
+     "odgovor": "k = 1/3, n = 32/3",
+     "nivoi": {
+      "vrsta_nagiba": 2,
+      "polozaj_tacaka": 2,
+      "opseg": 2
+     },
+     "kompetencije": [
+      "e1ce9802-e05b-541d-ae86-641087a49faf",
+      "5f3a9252-5252-54ed-9c00-f4c910b3b9a4"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "reprezentacija": "tabela",
+      "trazi": "oba"
+     }
+    },
+    {
+     "pitanje": "Linearna funkcija f(x) = kx + n data je tabelom:\n\n| x | f(x) |\n|---|---|\n| -3 | -35 |\n| -18 | 0 |\n\nOdredi nagib k i početnu vrednost n.\nNapiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b.",
+     "odgovor": "k = -7/3, n = -42",
+     "nivoi": {
+      "vrsta_nagiba": 3,
+      "polozaj_tacaka": 3,
+      "opseg": 3
+     },
+     "kompetencije": [
+      "e1ce9802-e05b-541d-ae86-641087a49faf",
+      "5f3a9252-5252-54ed-9c00-f4c910b3b9a4"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "reprezentacija": "tabela",
+      "trazi": "oba"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8fb4_tumacenje",
+   "iri": "T_8FB4_tumacenje",
+   "opis": "Tumačenje stope promene i početne vrednosti linearne funkcije u situaciji",
+   "standard": "8.F.B.4",
+   "implementacija": "tumacenje",
+   "tezina": [
+    {
+     "ime": "zamka",
+     "opis": "Vrsta netačnih ponuda",
+     "obrazlozenje": "Najčešća greška je zamena uloga nagiba i početne vrednosti (Eedi: \"Confuses the y-intercept with the gradient\"). Teže su ponude koje tačno imenuju ulogu broja, ali obrnu smer promene ili zamene uloge x i y, jer se razlikuju od tačne samo u jednom delu rečenice.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "nevezano",
+       "opis": "netačne ponude ne opisuju ni nagib ni početnu vrednost"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "zamena",
+       "opis": "jedna netačna ponuda zamenjuje nagib i početnu vrednost"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "smer",
+       "opis": "netačna ponuda obrće smer promene ili uloge x i y"
+      }
+     ]
+    },
+    {
+     "ime": "broj_ponuda",
+     "opis": "Broj ponuda",
+     "obrazlozenje": "Više ponuda smanjuje verovatnoću pogađanja i traži poređenje više tvrdnji.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "3",
+       "opis": "3 ponude"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "4",
+       "opis": "4 ponude"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "5",
+       "opis": "5 ponuda"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "velicina",
+     "vrednosti": [
+      "nagib",
+      "pocetna"
+     ],
+     "podrazumevano": "nagib"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_8FB4T_nagib",
+     "vestina": "lc_b2a9431b-e28d-5c7c-8a46-e0012eef91b8",
+     "uslovi": {
+      "velicina": [
+       "nagib"
+      ]
+     },
+     "primer": {
+      "pitanje": "Bazen se ravnomerno puni vodom. Veza je opisana funkcijom y = 3x + 55, gde je x vreme (u h), a y količina vode (u m³).\n\nŠta u ovoj situaciji znači broj 3?\n\nA) Za svakih 3 h količina vode se udvostruči.\nB) Kada se vreme poveća za 1 h, količina vode se poveća za 3 m³.\nC) Količina vode na kraju iznosi 3 m³.\nD) Na početku, kada je vreme 0 h, količina vode iznosi 3 m³.\n\nOdgovori slovom tačne ponude.",
+      "odgovor": "B",
+      "nivoi": {
+       "zamka": 1,
+       "broj_ponuda": 1
+      },
+      "kompetencije": [
+       "b2a9431b-e28d-5c7c-8a46-e0012eef91b8"
+      ],
+      "komp": {
+       "velicina": "nagib"
+      }
+     }
+    },
+    {
+     "iri": "R_8FB4T_pocetna",
+     "vestina": "lc_6c340f89-4534-5ed4-acee-bb1e959071d4",
+     "uslovi": {
+      "velicina": [
+       "pocetna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Bazen se ravnomerno puni vodom. Veza je opisana funkcijom y = 3x + 55, gde je x vreme (u h), a y količina vode (u m³).\n\nŠta u ovoj situaciji znači broj 55?\n\nA) Za svakih 55 h količina vode se udvostruči.\nB) Na početku, kada je vreme 0 h, količina vode iznosi 55 m³.\nC) Količina vode na kraju iznosi 55 m³.\nD) Kada se vreme poveća za 1 h, količina vode se poveća za 55 m³.\n\nOdgovori slovom tačne ponude.",
+      "odgovor": "B",
+      "nivoi": {
+       "zamka": 1,
+       "broj_ponuda": 1
+      },
+      "kompetencije": [
+       "6c340f89-4534-5ed4-acee-bb1e959071d4"
+      ],
+      "komp": {
+       "velicina": "pocetna"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [
+    {
+     "kljuc": "bazen",
+     "uvod": "Bazen se ravnomerno puni vodom."
+    },
+    {
+     "kljuc": "rezervoar",
+     "uvod": "Iz rezervoara ravnomerno ističe voda."
+    },
+    {
+     "kljuc": "sveca",
+     "uvod": "Sveća ravnomerno gori."
+    },
+    {
+     "kljuc": "taksi",
+     "uvod": "Cena taksi vožnje zavisi od pređenog puta."
+    }
+   ],
+   "broj_kombinacija": 2,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Iz rezervoara ravnomerno ističe voda. Veza je opisana funkcijom y = 60 - x, gde je x vreme (u h), a y količina vode (u l).\n\nŠta u ovoj situaciji znači broj 1?\n\nA) Kada se vreme poveća za 1 h, količina vode se smanji za 1 l.\nB) Vreme može biti najviše 1 h.\nC) Količina vode je uvek 1 l, bez obzira na vreme.\n\nOdgovori slovom tačne ponude.",
+     "odgovor": "A",
+     "nivoi": {
+      "zamka": 0,
+      "broj_ponuda": 0
+     },
+     "kompetencije": [
+      "b2a9431b-e28d-5c7c-8a46-e0012eef91b8"
+     ],
+     "komp": {
+      "velicina": "nagib"
+     }
+    },
+    {
+     "pitanje": "Iz rezervoara ravnomerno ističe voda. Veza je opisana funkcijom y = 60 - x, gde je x vreme (u h), a y količina vode (u l).\n\nŠta u ovoj situaciji znači broj 1?\n\nA) Kada se vreme poveća za 1 h, količina vode se smanji za 1 l.\nB) Količina vode je uvek 1 l, bez obzira na vreme.\nC) Na početku, kada je vreme 0 h, količina vode iznosi 1 l.\nD) Vreme može biti najviše 1 h.\n\nOdgovori slovom tačne ponude.",
+     "odgovor": "A",
+     "nivoi": {
+      "zamka": 1,
+      "broj_ponuda": 1
+     },
+     "kompetencije": [
+      "b2a9431b-e28d-5c7c-8a46-e0012eef91b8"
+     ],
+     "komp": {
+      "velicina": "nagib"
+     }
+    },
+    {
+     "pitanje": "Iz rezervoara ravnomerno ističe voda. Veza je opisana funkcijom y = 60 - x, gde je x vreme (u h), a y količina vode (u l).\n\nŠta u ovoj situaciji znači broj 1?\n\nA) Kada se vreme poveća za 1 h, količina vode se smanji za 1 l.\nB) Kada se vreme poveća za 1 h, količina vode se poveća za 1 l.\nC) Na početku, kada je vreme 0 h, količina vode iznosi 1 l.\nD) Za svakih 1 h količina vode se udvostruči.\nE) Kada se količina vode poveća za 1 l, vreme se poveća za 1 h.\n\nOdgovori slovom tačne ponude.",
+     "odgovor": "A",
+     "nivoi": {
+      "zamka": 2,
+      "broj_ponuda": 2
+     },
+     "kompetencije": [
+      "b2a9431b-e28d-5c7c-8a46-e0012eef91b8"
+     ],
+     "komp": {
+      "velicina": "nagib"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_8fb5_kvalitativno",
+   "iri": "T_8FB5_kvalitativno",
+   "opis": "Kvalitativni opis grafika funkcije i izbor grafika prema opisu",
+   "standard": "8.F.B.5",
+   "implementacija": "kvalitativno",
+   "tezina": [
+    {
+     "ime": "broj_delova",
+     "opis": "Broj delova grafika",
+     "obrazlozenje": "Svaki deo izlomljene linije je jedno ponašanje (raste, opada, ne menja se); više delova znači duži opis koji treba uskladiti sa grafikom.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "2",
+       "opis": "2 dela"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "3",
+       "opis": "3 dela"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "4",
+       "opis": "4 dela"
+      }
+     ]
+    },
+    {
+     "ime": "slicnost",
+     "opis": "Sličnost ponuda",
+     "obrazlozenje": "Kada se netačna ponuda razlikuje od tačne u samo jednom delu (ili opisuje dva dela redom), učenik mora da proveri ceo tok; česta je greška čitanja grafika kao slike situacije umesto promene veličine.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "razliciti",
+       "opis": "opis jednog dela; netačni grafici se razlikuju u bar dva dela"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "slicni",
+       "opis": "opis dva uzastopna dela; bar jedan netačan grafik se razlikuje u samo jednom delu"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "zadatak",
+     "vrednosti": [
+      "izbor_grafika",
+      "opis_grafika"
+     ],
+     "podrazumevano": "opis_grafika"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_8FB5_izbor",
+     "vestina": "lc_f0af8f05-3a5f-5ea0-a04b-f29e2ae8e2a9",
+     "uslovi": {
+      "zadatak": [
+       "izbor_grafika"
+      ]
+     },
+     "primer": {
+      "pitanje": "Broj ljudi u prodavnici prvo raste, zatim se ne menja, a na kraju opada. Na horizontalnoj osi grafika je vreme.\n\nKoji grafik odgovara ovom opisu? Svaki grafik je izlomljena linija koja redom spaja navedene tačke.\n\nA) (0, 3), (1, 5), (3, 5) i (4, 3)\nB) (0, 5), (3, 5), (6, 9) i (9, 9)\nC) (0, 6), (2, 9), (4, 9) i (6, 11)\nD) (0, 6), (1, 6), (3, 9) i (5, 6)\n\nOdgovori slovom tačne ponude.",
+      "odgovor": "A",
+      "nivoi": {
+       "broj_delova": 1,
+       "slicnost": 1
+      },
+      "kompetencije": [
+       "f0af8f05-3a5f-5ea0-a04b-f29e2ae8e2a9"
+      ],
+      "komp": {
+       "zadatak": "izbor_grafika"
+      }
+     }
+    },
+    {
+     "iri": "R_8FB5_opis",
+     "vestina": "lc_13cc406a-cb0c-5917-9440-9be51de9017f",
+     "uslovi": {
+      "zadatak": [
+       "opis_grafika"
+      ]
+     },
+     "primer": {
+      "pitanje": "Grafik funkcije je izlomljena linija koja redom spaja tačke (0, 2), (1, 5), (2, 2) i (4, 4).\n\nKako se menja vrednost y od x = 0 do x = 2?\n\nA) Vrednost y prvo raste, a zatim opada.\nB) Vrednost y prvo raste, a zatim se ne menja.\nC) Vrednost y prvo opada, a zatim raste.\nD) Vrednost y prvo se ne menja, a zatim opada.\n\nOdgovori slovom tačne ponude.",
+      "odgovor": "A",
+      "nivoi": {
+       "broj_delova": 1,
+       "slicnost": 1
+      },
+      "kompetencije": [
+       "13cc406a-cb0c-5917-9440-9be51de9017f"
+      ],
+      "komp": {
+       "zadatak": "opis_grafika"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [],
+   "broj_kombinacija": 2,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Grafik funkcije je izlomljena linija koja redom spaja tačke (0, 6), (1, 9) i (2, 9).\n\nKako se menja vrednost y od x = 1 do x = 2?\n\nA) Vrednost y se ne menja.\nB) Vrednost y opada.\nC) Vrednost y raste.\n\nOdgovori slovom tačne ponude.",
+     "odgovor": "A",
+     "nivoi": {
+      "broj_delova": 0,
+      "slicnost": 0
+     },
+     "kompetencije": [
+      "13cc406a-cb0c-5917-9440-9be51de9017f"
+     ],
+     "komp": {
+      "zadatak": "opis_grafika"
+     }
+    },
+    {
+     "pitanje": "Grafik funkcije je izlomljena linija koja redom spaja tačke (0, 6), (1, 9), (2, 9) i (4, 13).\n\nKako se menja vrednost y od x = 1 do x = 4?\n\nA) Vrednost y prvo opada, a zatim raste.\nB) Vrednost y prvo se ne menja, a zatim raste.\nC) Vrednost y prvo se ne menja, a zatim opada.\nD) Vrednost y prvo opada, a zatim se ne menja.\n\nOdgovori slovom tačne ponude.",
+     "odgovor": "B",
+     "nivoi": {
+      "broj_delova": 1,
+      "slicnost": 1
+     },
+     "kompetencije": [
+      "13cc406a-cb0c-5917-9440-9be51de9017f"
+     ],
+     "komp": {
+      "zadatak": "opis_grafika"
+     }
+    },
+    {
+     "pitanje": "Grafik funkcije je izlomljena linija koja redom spaja tačke (0, 6), (1, 9), (2, 9), (4, 13) i (6, 9).\n\nKako se menja vrednost y od x = 0 do x = 2?\n\nA) Vrednost y prvo opada, a zatim raste.\nB) Vrednost y prvo raste, a zatim opada.\nC) Vrednost y prvo opada, a zatim se ne menja.\nD) Vrednost y prvo raste, a zatim se ne menja.\n\nOdgovori slovom tačne ponude.",
+     "odgovor": "D",
+     "nivoi": {
+      "broj_delova": 2,
+      "slicnost": 1
+     },
+     "kompetencije": [
+      "13cc406a-cb0c-5917-9440-9be51de9017f"
+     ],
+     "komp": {
+      "zadatak": "opis_grafika"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_hsfifb6_prosecna_promena",
+   "iri": "T_HSFIFB6_prosecna_promena",
+   "opis": "Prosečna brzina promene funkcije na intervalu",
+   "standard": "HSF-IF.B.6",
+   "implementacija": "prosecna_promena",
+   "tezina": [
+    {
+     "ime": "vrsta_funkcije",
+     "opis": "Vrsta funkcije",
+     "obrazlozenje": "Kod linearne funkcije prosečna brzina promene ne zavisi od intervala; kod kvadratne i kubne zavisi, pa učenik koji uzme nagib između bilo koje dve susedne tačke ili samo promenu y greši. Viši stepen povećava i računanje vrednosti.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "linearna",
+       "opis": "linearna funkcija"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "kvadratna",
+       "opis": "kvadratna funkcija"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "kubna",
+       "opis": "kubna funkcija"
+      }
+     ]
+    },
+    {
+     "ime": "rezultat",
+     "opis": "Vrsta rezultata",
+     "obrazlozenje": "Kada se promena y ne deli tačno dužinom intervala, rezultat je razlomak i greška \"promena y umesto količnika\" se ne može prikriti zaokruživanjem.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "ceo",
+       "opis": "prosečna brzina promene je ceo broj"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "razlomak",
+       "opis": "prosečna brzina promene nije ceo broj"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "prikaz",
+     "vrednosti": [
+      "formula",
+      "grafik",
+      "kontekst",
+      "tabela"
+     ],
+     "podrazumevano": "formula"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_HSFIFB6_grafik",
+     "vestina": "lc_ec373d80-fbd7-58c3-b8c2-d71abefa9039",
+     "uslovi": {
+      "prikaz": [
+       "grafik"
+      ]
+     },
+     "primer": {
+      "pitanje": "Na grafiku funkcije f mogu se očitati tačke (-2, 2), (-1, 5/2), (0, 0), (2, -14) i (4, -40).\n\nKolika je prosečna brzina promene funkcije f na intervalu od x = -1 do x = 4?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+      "odgovor": "-17/2",
+      "nivoi": {
+       "vrsta_funkcije": 1,
+       "rezultat": 1
+      },
+      "kompetencije": [
+       "ec373d80-fbd7-58c3-b8c2-d71abefa9039"
+      ],
+      "komp": {
+       "prikaz": "grafik"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFIFB6_kontekst",
+     "vestina": "lc_5409556b-2f94-54b7-8d77-4ce5d3e86e27",
+     "uslovi": {
+      "prikaz": [
+       "kontekst"
+      ]
+     },
+     "primer": {
+      "pitanje": "Lopta je bačena uvis; x je vreme od bacanja.\n\n| vreme (s) | visina lopte (m) |\n|---|---|\n| 0 | 73 |\n| 1 | 69,5 |\n| 2 | 63 |\n| 3 | 53,5 |\n| 6 | 7 |\n\nKoja tvrdnja tačno opisuje prosečnu brzinu promene od x = 1 do x = 6?\n\nA) Od x = 1 do x = 6 visina lopte je u proseku opadala za 62,5 m po s.\nB) Za x = 6 visina lopte iznosi -12,5 m.\nC) Od x = 1 do x = 6 visina lopte je u proseku opadala za 12,5 m po s.\nD) Od x = 1 do x = 6 visina lopte je u proseku rasla za 12,5 m po s.\n\nOdgovori slovom tačne ponude.",
+      "odgovor": "C",
+      "nivoi": {
+       "vrsta_funkcije": 1,
+       "rezultat": 1
+      },
+      "kompetencije": [
+       "5409556b-2f94-54b7-8d77-4ce5d3e86e27"
+      ],
+      "komp": {
+       "prikaz": "kontekst"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFIFB6_racun",
+     "vestina": "lc_da9534b0-d837-5e37-ae66-d506a2231d78",
+     "uslovi": {
+      "prikaz": [
+       "formula",
+       "tabela"
+      ]
+     },
+     "primer": {
+      "pitanje": "Funkcija je data formulom f(x) = -(3/2)x² - 4x.\n\nKolika je prosečna brzina promene funkcije f na intervalu od x = -1 do x = 4?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+      "odgovor": "-17/2",
+      "nivoi": {
+       "vrsta_funkcije": 1,
+       "rezultat": 1
+      },
+      "kompetencije": [
+       "da9534b0-d837-5e37-ae66-d506a2231d78"
+      ],
+      "komp": {
+       "prikaz": "formula"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [
+    {
+     "kljuc": "lopta",
+     "uvod": "Lopta je bačena uvis; x je vreme od bacanja."
+    },
+    {
+     "kljuc": "temperatura",
+     "uvod": "Temperatura vazduha merena je tokom dana; x je broj časova od početka merenja."
+    }
+   ],
+   "broj_kombinacija": 4,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Funkcija je data formulom f(x) = -x - 1.\n\nKolika je prosečna brzina promene funkcije f na intervalu od x = -2 do x = 0?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+     "odgovor": "-1",
+     "nivoi": {
+      "vrsta_funkcije": 0,
+      "rezultat": 0
+     },
+     "kompetencije": [
+      "da9534b0-d837-5e37-ae66-d506a2231d78"
+     ],
+     "komp": {
+      "prikaz": "formula"
+     }
+    },
+    {
+     "pitanje": "Funkcija je data formulom f(x) = -(3/2)x² + 2x + 1.\n\nKolika je prosečna brzina promene funkcije f na intervalu od x = -3 do x = 2?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+     "odgovor": "7/2",
+     "nivoi": {
+      "vrsta_funkcije": 1,
+      "rezultat": 1
+     },
+     "kompetencije": [
+      "da9534b0-d837-5e37-ae66-d506a2231d78"
+     ],
+     "komp": {
+      "prikaz": "formula"
+     }
+    },
+    {
+     "pitanje": "Funkcija je data formulom f(x) = x³ + x² - (3/2)x + 4.\n\nKolika je prosečna brzina promene funkcije f na intervalu od x = -2 do x = 2?\nNapiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b.",
+     "odgovor": "5/2",
+     "nivoi": {
+      "vrsta_funkcije": 2,
+      "rezultat": 1
+     },
+     "kompetencije": [
+      "da9534b0-d837-5e37-ae66-d506a2231d78"
+     ],
+     "komp": {
+      "prikaz": "formula"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_hsfifc7a_preseci",
+   "iri": "T_HSFIFC7a_preseci",
+   "opis": "Preseci grafika linearne funkcije sa koordinatnim osama",
+   "standard": "HSF-IF.C.7.a",
+   "implementacija": "preseci",
+   "tezina": [
+    {
+     "ime": "oblik",
+     "opis": "Oblik jednačine",
+     "obrazlozenje": "Iz oblika y = kx + n presek sa y-osom čita se direktno; u implicitnom obliku oba preseka se dobijaju zamenom x = 0 i y = 0, a učenici često pročitaju slobodan član kao presek sa y-osom.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "eksplicitni",
+       "opis": "y = kx + n"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "implicitni",
+       "opis": "ax + by = c"
+      }
+     ]
+    },
+    {
+     "ime": "presek",
+     "opis": "Presek sa x-osom",
+     "obrazlozenje": "Necela nula funkcije traži deljenje i rad sa razlomcima i ne može se pročitati sa celobrojne mreže.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "ceo",
+       "opis": "presek sa x-osom je ceo broj"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "razlomak",
+       "opis": "presek sa x-osom nije ceo broj"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "kontekst",
+     "vrednosti": [
+      "matematicki",
+      "realni"
+     ],
+     "podrazumevano": "matematicki"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_HSFIFC7a_matematicki",
+     "vestina": "lc_5ee603c3-6430-5a02-92ef-bc00f7cb1a6d",
+     "uslovi": {
+      "kontekst": [
+       "matematicki"
+      ]
+     },
+     "primer": {
+      "pitanje": "Treba nacrtati grafik prave -6x - 5y = -19.\n\nU kojim tačkama grafik seče x-osu i y-osu?\nNapiši obe tačke u obliku: (a, 0) i (0, b). Razlomak piši kao a/b.",
+      "odgovor": "(19/6, 0) i (0, 19/5)",
+      "nivoi": {
+       "oblik": 1,
+       "presek": 1
+      },
+      "kompetencije": [
+       "5ee603c3-6430-5a02-92ef-bc00f7cb1a6d"
+      ],
+      "komp": {
+       "kontekst": "matematicki"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFIFC7a_realni",
+     "vestina": "lc_67ef0ce9-3dbe-53c0-ac19-9baa91cba7bd",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ]
+     },
+     "primer": {
+      "pitanje": "Baterija telefona se ravnomerno prazni. Veza između x (vreme, u h) i y (napunjenost baterije, u %) data je jednačinom 13x + y = 100. Treba nacrtati grafik ove veze.\n\nU kojim tačkama grafik seče x-osu i y-osu?\nNapiši obe tačke u obliku: (a, 0) i (0, b). Razlomak piši kao a/b.",
+      "odgovor": "(100/13, 0) i (0, 100)",
+      "nivoi": {
+       "oblik": 1,
+       "presek": 1
+      },
+      "kompetencije": [
+       "67ef0ce9-3dbe-53c0-ac19-9baa91cba7bd"
+      ],
+      "komp": {
+       "kontekst": "realni"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [
+    {
+     "kljuc": "baterija",
+     "uvod": "Baterija telefona se ravnomerno prazni."
+    },
+    {
+     "kljuc": "rezervoar",
+     "uvod": "Iz rezervoara ravnomerno ističe voda."
+    },
+    {
+     "kljuc": "sveca",
+     "uvod": "Sveća ravnomerno gori."
+    }
+   ],
+   "broj_kombinacija": 2,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Treba nacrtati grafik prave y = 2x + 6.\n\nU kojim tačkama grafik seče x-osu i y-osu?\nNapiši obe tačke u obliku: (a, 0) i (0, b). Razlomak piši kao a/b.",
+     "odgovor": "(-3, 0) i (0, 6)",
+     "nivoi": {
+      "oblik": 0,
+      "presek": 0
+     },
+     "kompetencije": [
+      "5ee603c3-6430-5a02-92ef-bc00f7cb1a6d"
+     ],
+     "komp": {
+      "kontekst": "matematicki"
+     }
+    },
+    {
+     "pitanje": "Treba nacrtati grafik prave 2x - 6y = 1.\n\nU kojim tačkama grafik seče x-osu i y-osu?\nNapiši obe tačke u obliku: (a, 0) i (0, b). Razlomak piši kao a/b.",
+     "odgovor": "(1/2, 0) i (0, -1/6)",
+     "nivoi": {
+      "oblik": 1,
+      "presek": 1
+     },
+     "kompetencije": [
+      "5ee603c3-6430-5a02-92ef-bc00f7cb1a6d"
+     ],
+     "komp": {
+      "kontekst": "matematicki"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_hsflea1b_konstantna_stopa",
+   "iri": "T_HSFLEA1b_konstantna_stopa",
+   "opis": "Da li se veličina menja stalnom stopom",
+   "standard": "HSF-LE.A.1.b",
+   "implementacija": "konstantna_stopa",
+   "tezina": [
+    {
+     "ime": "zamka",
+     "opis": "Zamka u situaciji",
+     "obrazlozenje": "Opis: razlika između dodavanja stalnog iznosa i umnožavanja je očigledna, a procenat početnog i procenat trenutnog iznosa razlikuju se samo u jednoj reči; stopa zadata na drugom intervalu ili rastući priraštaji traže pažljivo čitanje. Tabela: umnožavanje se vidi odmah, kvadratni rast i opadanje traže računanje razlika, a neravnomerni koraci x prikrivaju stalnu stopu (Eedi: \"Assumes that values in a table are consecutive\").",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "ocigledna",
+       "opis": "opis: stalni iznos ili umnožavanje; tabela: ravnomerni x, rast stalnim iznosom ili umnožavanjem"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "procenat",
+       "opis": "opis: procenat početnog ili trenutnog iznosa; tabela: ravnomerni x, opadanje stalnim iznosom ili kvadratni rast"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "skrivena",
+       "opis": "opis: stopa zadata na drugom intervalu ili rastući priraštaji; tabela: neravnomerni x"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "prikaz",
+     "vrednosti": [
+      "opis",
+      "tabela"
+     ],
+     "podrazumevano": "opis"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_HSFLEA1b",
+     "vestina": "lc_646e93bc-23b5-57bc-9e03-b7ae4f4ef83c",
+     "uslovi": {
+      "prikaz": [
+       "opis",
+       "tabela"
+      ]
+     },
+     "primer": {
+      "pitanje": "Na računu je 40 EUR. Svake godine banka doda kamatu od 5% iznosa koji je tada na računu (složena kamata).\n\nDa li se posmatrana veličina menja stalnom stopom, odnosno za isti iznos u svakom intervalu iste dužine?\nOdgovori sa: da ili ne.",
+      "odgovor": "ne",
+      "nivoi": {
+       "zamka": 1
+      },
+      "kompetencije": [
+       "646e93bc-23b5-57bc-9e03-b7ae4f4ef83c"
+      ],
+      "komp": {
+       "prikaz": "opis"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [],
+   "broj_kombinacija": 2,
+   "primeri_nivoa": [
+    {
+     "pitanje": "U bazenu je 50 m³ vode. Svakog sata se u njega ulije još 6 m³.\n\nDa li se posmatrana veličina menja stalnom stopom, odnosno za isti iznos u svakom intervalu iste dužine?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 0
+     },
+     "kompetencije": [
+      "646e93bc-23b5-57bc-9e03-b7ae4f4ef83c"
+     ],
+     "komp": {
+      "prikaz": "opis"
+     }
+    },
+    {
+     "pitanje": "Cena karte je 50 din i svake godine poskupi za 10% prvobitne cene.\n\nDa li se posmatrana veličina menja stalnom stopom, odnosno za isti iznos u svakom intervalu iste dužine?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 1
+     },
+     "kompetencije": [
+      "646e93bc-23b5-57bc-9e03-b7ae4f4ef83c"
+     ],
+     "komp": {
+      "prikaz": "opis"
+     }
+    },
+    {
+     "pitanje": "U rezervoaru je 50 l vode. Svakih 15 minuta iz njega istekne 6 l. Posmatra se količina vode u rezervoaru.\n\nDa li se posmatrana veličina menja stalnom stopom, odnosno za isti iznos u svakom intervalu iste dužine?\nOdgovori sa: da ili ne.",
+     "odgovor": "da",
+     "nivoi": {
+      "zamka": 2
+     },
+     "kompetencije": [
+      "646e93bc-23b5-57bc-9e03-b7ae4f4ef83c"
+     ],
+     "komp": {
+      "prikaz": "opis"
+     }
+    }
+   ]
+  },
+  {
+   "id": "lf_hsflea2_konstrukcija",
+   "iri": "T_HSFLEA2_konstrukcija",
+   "opis": "Konstrukcija linearne funkcije iz datih podataka",
+   "standard": "HSF-LE.A.2",
+   "implementacija": "konstrukcija",
+   "tezina": [
+    {
+     "ime": "brojevi",
+     "opis": "Vrsta koeficijenata",
+     "obrazlozenje": "Kada nagib ili odsečak nisu celi brojevi, odgovor traži rad sa razlomcima i ne može se proveriti napamet na celobrojnoj mreži.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "celi",
+       "opis": "nagib i odsečak (ili konstanta prave) su celi brojevi"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "razlomci",
+       "opis": "nagib, odsečak ili konstanta prave nije ceo broj"
+      }
+     ]
+    },
+    {
+     "ime": "opseg",
+     "opis": "Veličina brojeva",
+     "obrazlozenje": "Veći brojevi povećavaju računski deo zadatka, a ne menjaju potrebne veštine.",
+     "nivoi": [
+      {
+       "indeks": 0,
+       "vrednost": "10",
+       "opis": "svi prikazani brojevi ≤ 10"
+      },
+      {
+       "indeks": 1,
+       "vrednost": "30",
+       "opis": "najveći prikazani broj između 11 i 30"
+      },
+      {
+       "indeks": 2,
+       "vrednost": "100",
+       "opis": "najveći prikazani broj između 31 i 100"
+      }
+     ]
+    }
+   ],
+   "kompetencija": [
+    {
+     "ime": "kontekst",
+     "vrednosti": [
+      "matematicki",
+      "realni"
+     ],
+     "podrazumevano": "matematicki"
+    },
+    {
+     "ime": "dato",
+     "vrednosti": [
+      "dve_tacke",
+      "grafik",
+      "horizontalna",
+      "niz",
+      "tacka_nagib",
+      "vertikalna"
+     ],
+     "podrazumevano": "dve_tacke"
+    }
+   ],
+   "pravila": [
+    {
+     "iri": "R_HSFLEA2_dve_tacke",
+     "vestina": "lc_b1c76477-8b9c-5600-a773-80d468f1828b",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "dato": [
+       "dve_tacke"
+      ]
+     },
+     "primer": {
+      "pitanje": "Iz rezervoara ravnomerno ističe voda. Kada je vreme 12 h, količina vode iznosi 19 l, a kada je vreme 16 h, količina vode iznosi 14 l. Neka je x vreme (u h), a y količina vode (u l).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "y = -5/4x + 34",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "b1c76477-8b9c-5600-a773-80d468f1828b",
+       "f206886c-6628-5dbd-a241-acc362587b88"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "dato": "dve_tacke"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFLEA2_grafik",
+     "vestina": "lc_0481241f-0379-5894-af6e-94c154b5c75c",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "dato": [
+       "grafik"
+      ]
+     },
+     "primer": {
+      "pitanje": "Iz rezervoara ravnomerno ističe voda. Na grafiku ove veze, gde je x vreme (u h), a y količina vode (u l), označene su tačke (12, 19) i (16, 14).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "y = -5/4x + 34",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "0481241f-0379-5894-af6e-94c154b5c75c",
+       "f206886c-6628-5dbd-a241-acc362587b88"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "dato": "grafik"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFLEA2_horizontalna",
+     "vestina": "lc_292473be-87e5-56b0-b12f-1c7d1f4c22f5",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "dato": [
+       "horizontalna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Članarina u teretani iznosi 21,5 EUR mesečno, bez obzira na to koliko puta se dolazi. Neka je x broj dolazaka u mesecu, a y mesečni iznos članarine (u EUR).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "y = 43/2",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "292473be-87e5-56b0-b12f-1c7d1f4c22f5"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "dato": "horizontalna"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFLEA2_matematicki",
+     "vestina": "lc_35102d70-6aea-505b-85c7-fdff4ceb58af",
+     "uslovi": {
+      "kontekst": [
+       "matematicki"
+      ]
+     },
+     "primer": {
+      "pitanje": "Prava prolazi kroz tačke (-12, 8) i (-9, 22).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "y = 14/3x + 64",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "35102d70-6aea-505b-85c7-fdff4ceb58af"
+      ],
+      "komp": {
+       "kontekst": "matematicki",
+       "dato": "dve_tacke"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFLEA2_opste",
+     "vestina": "lc_f206886c-6628-5dbd-a241-acc362587b88",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "dato": [
+       "dve_tacke",
+       "grafik",
+       "niz"
+      ]
+     },
+     "primer": {
+      "pitanje": "Iz rezervoara ravnomerno ističe voda. Kada je vreme 12 h, količina vode iznosi 19 l, a kada je vreme 16 h, količina vode iznosi 14 l. Neka je x vreme (u h), a y količina vode (u l).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "y = -5/4x + 34",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "b1c76477-8b9c-5600-a773-80d468f1828b",
+       "f206886c-6628-5dbd-a241-acc362587b88"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "dato": "dve_tacke"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFLEA2_tacka_nagib",
+     "vestina": "lc_31441479-cfd2-5fe3-8bee-9c0bfd8c6157",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "dato": [
+       "tacka_nagib"
+      ]
+     },
+     "primer": {
+      "pitanje": "Iz rezervoara ravnomerno ističe voda. Količina vode se smanjuje za 1,25 l po h. Kada je vreme 12 h, količina vode iznosi 19 l. Neka je x vreme (u h), a y količina vode (u l).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "y = -5/4x + 34",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "31441479-cfd2-5fe3-8bee-9c0bfd8c6157"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "dato": "tacka_nagib"
+      }
+     }
+    },
+    {
+     "iri": "R_HSFLEA2_vertikalna",
+     "vestina": "lc_b175a42f-27b6-525a-b33a-6e518abb2c73",
+     "uslovi": {
+      "kontekst": [
+       "realni"
+      ],
+      "dato": [
+       "vertikalna"
+      ]
+     },
+     "primer": {
+      "pitanje": "Na planu grada ulica ide tačno u pravcu sever–jug i prolazi kroz tačke (5/2, 11) i (5/2, 13). Koordinate su u stotinama metara; x-osa je usmerena ka istoku, a y-osa ka severu.\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+      "odgovor": "x = 5/2",
+      "nivoi": {
+       "brojevi": 1,
+       "opseg": 1
+      },
+      "kompetencije": [
+       "b175a42f-27b6-525a-b33a-6e518abb2c73"
+      ],
+      "komp": {
+       "kontekst": "realni",
+       "dato": "vertikalna"
+      }
+     }
+    }
+   ],
+   "nekompatibilnosti": [],
+   "situacije": [
+    {
+     "kljuc": "baterija",
+     "uvod": "Baterija telefona se ravnomerno prazni."
+    },
+    {
+     "kljuc": "bazen",
+     "uvod": "Bazen se ravnomerno puni vodom."
+    },
+    {
+     "kljuc": "rezervoar",
+     "uvod": "Iz rezervoara ravnomerno ističe voda."
+    },
+    {
+     "kljuc": "sveca",
+     "uvod": "Sveća ravnomerno gori."
+    },
+    {
+     "kljuc": "taksi",
+     "uvod": "Cena taksi vožnje zavisi od pređenog puta."
+    }
+   ],
+   "broj_kombinacija": 12,
+   "primeri_nivoa": [
+    {
+     "pitanje": "Prava prolazi kroz tačke (-8, -2) i (-7, -5).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+     "odgovor": "y = -3x - 26",
+     "nivoi": {
+      "brojevi": 0,
+      "opseg": 0
+     },
+     "kompetencije": [
+      "35102d70-6aea-505b-85c7-fdff4ceb58af"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "dato": "dve_tacke"
+     }
+    },
+    {
+     "pitanje": "Prava prolazi kroz tačke (-24, -14) i (-20, -17).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+     "odgovor": "y = -3/4x - 32",
+     "nivoi": {
+      "brojevi": 1,
+      "opseg": 1
+     },
+     "kompetencije": [
+      "35102d70-6aea-505b-85c7-fdff4ceb58af"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "dato": "dve_tacke"
+     }
+    },
+    {
+     "pitanje": "Prava prolazi kroz tačke (92, -84) i (100, -90).\n\nNapiši jednačinu prave koja opisuje ovu vezu.\nNapiši odgovor kao jednačinu, na primer y = 2x - 1 ili x = 3. Razlomak piši kao a/b.",
+     "odgovor": "y = -3/4x - 15",
+     "nivoi": {
+      "brojevi": 1,
+      "opseg": 2
+     },
+     "kompetencije": [
+      "35102d70-6aea-505b-85c7-fdff4ceb58af"
+     ],
+     "komp": {
+      "kontekst": "matematicki",
+      "dato": "dve_tacke"
+     }
+    }
+   ]
+  }
+ ],
+ "veze": [
+  {
+   "od": "7.G.A.1",
+   "ka": "8.EE.B.6",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "7.RP.A.2",
+   "ka": "8.EE.B.6",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.G.A.5",
+   "ka": "8.EE.B.6",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "7.RP.A.2",
+   "ka": "8.EE.B.5",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "7.RP.A.2",
+   "ka": "8.F.A.1",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "7.RP.A.2",
+   "ka": "8.F.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.1",
+   "ka": "8.F.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.EE.B.5",
+   "ka": "8.F.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.EE.B.6",
+   "ka": "8.F.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "7.RP.A.2",
+   "ka": "8.F.B.4",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.3",
+   "ka": "8.F.B.4",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "HSF-IF.A.1",
+   "ka": "HSF-IF.C.7.a",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "HSF-LE.A.1",
+   "ka": "HSF-LE.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSF-LE.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.1",
+   "ka": "8.F.A.3",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.2",
+   "ka": "8.F.A.3",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.EE.B.6",
+   "ka": "8.F.A.3",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.1",
+   "ka": "8.F.B.5",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.2",
+   "ka": "8.F.B.5",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.A.3",
+   "ka": "8.F.B.5",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSA-CED.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSF-BF.A.1.a",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSF-BF.A.2",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSF-IF.B.6",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSF-LE.A.1",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSF-LE.B.5",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "8.F.B.4",
+   "ka": "HSS-ID.C.7",
+   "tip": "buildsTowards"
+  },
+  {
+   "od": "HSF-LE.A.1.b",
+   "ka": "HSF-LE.A.1",
+   "tip": "isPartOf"
+  }
+ ]
+}

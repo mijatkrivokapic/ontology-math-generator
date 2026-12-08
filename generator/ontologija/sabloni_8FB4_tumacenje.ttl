@@ -1,0 +1,58 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: 8.F.B.4, tumačenje stope promene i početne vrednosti u kontekstu
+#################################################################
+
+sab:T_8FB4_tumacenje a sab:Sablon ;
+    rdfs:label "Tumačenje stope promene i početne vrednosti linearne funkcije u situaciji"@sr ;
+    sab:rgIme "lf_8fb4_tumacenje" ;
+    sab:standard lf:std_8_F_B_4 ;
+    sab:implementacija "tumacenje" ;
+    sab:atributTezine sab:A_8FB4T_zamka , sab:A_8FB4T_broj_ponuda ;
+    sab:atributKompetencije sab:K_8FB4T_velicina ;
+    sab:pravilo sab:R_8FB4T_nagib , sab:R_8FB4T_pocetna ;
+    sab:situacija sab:S_taksi_cena , sab:S_bazen , sab:S_rezervoar_voda , sab:S_sveca_visina ;
+    sab:tekst
+        [ sab:kljuc "uvod" ; sab:sadrzaj "{uvod} Veza je opisana funkcijom {funkcija}, gde je x {imeX} (u {jedX}), a y {imeY} (u {jedY})." ] ,
+        [ sab:kljuc "pitanje" ; sab:sadrzaj "Šta u ovoj situaciji znači broj {broj}?" ] ,
+        [ sab:kljuc "nagib" ; sab:sadrzaj "Kada se {imeX} poveća za 1 {jedX}, {imeY} se {promena} za {v} {jedY}." ] ,
+        [ sab:kljuc "pocetna" ; sab:sadrzaj "Na početku, kada je {imeX} 0 {jedX}, {imeY} iznosi {v} {jedY}." ] ,
+        [ sab:kljuc "obrnuto" ; sab:sadrzaj "Kada se {imeY} poveća za 1 {jedY}, {imeX} se poveća za {v} {jedX}." ] ,
+        [ sab:kljuc "pocetna_obrnuto" ; sab:sadrzaj "Kada je {imeY} 0 {jedY}, {imeX} iznosi {v} {jedX}." ] ,
+        [ sab:kljuc "nevezano_stalno" ; sab:sadrzaj "{ImeY} je uvek {v} {jedY}, bez obzira na {imeX}." ] ,
+        [ sab:kljuc "nevezano_najvise" ; sab:sadrzaj "{ImeX} može biti najviše {v} {jedX}." ] ,
+        [ sab:kljuc "nevezano_kraj" ; sab:sadrzaj "{ImeY} na kraju iznosi {v} {jedY}." ] ,
+        [ sab:kljuc "nevezano_dupli" ; sab:sadrzaj "Za svakih {v} {jedX} {imeY} se udvostruči." ] ,
+        [ sab:kljuc "poveca" ; sab:sadrzaj "poveća" ] ,
+        [ sab:kljuc "smanji" ; sab:sadrzaj "smanji" ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Odgovori slovom tačne ponude." ] .
+
+sab:A_8FB4T_zamka a sab:AtributTezine ;
+    rdfs:label "Vrsta netačnih ponuda"@sr ;
+    sab:imePolja "zamka" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Najčešća greška je zamena uloga nagiba i početne vrednosti (Eedi: \"Confuses the y-intercept with the gradient\"). Teže su ponude koje tačno imenuju ulogu broja, ali obrnu smer promene ili zamene uloge x i y, jer se razlikuju od tačne samo u jednom delu rečenice."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "nevezano" ; rdfs:label "netačne ponude ne opisuju ni nagib ni početnu vrednost"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "zamena" ; rdfs:label "jedna netačna ponuda zamenjuje nagib i početnu vrednost"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "smer" ; rdfs:label "netačna ponuda obrće smer promene ili uloge x i y"@sr ] .
+
+sab:A_8FB4T_broj_ponuda a sab:AtributTezine ;
+    rdfs:label "Broj ponuda"@sr ;
+    sab:imePolja "broj_ponuda" ; sab:tipVrednosti "integer" ; sab:redosled 2 ;
+    sab:obrazlozenje "Više ponuda smanjuje verovatnoću pogađanja i traži poređenje više tvrdnji."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 3 ; rdfs:label "3 ponude"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 4 ; rdfs:label "4 ponude"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 5 ; rdfs:label "5 ponuda"@sr ] .
+
+sab:K_8FB4T_velicina a sab:AtributKompetencije ;
+    sab:imePolja "velicina" ; sab:dozvoljeno "nagib" , "pocetna" ; sab:podrazumevano "nagib" .
+
+sab:R_8FB4T_nagib a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FB4T_velicina ; sab:vrednost "nagib" ] ;
+    sab:meri lf:lc_b2a9431b-e28d-5c7c-8a46-e0012eef91b8 .   # Interpret the rate of change ... in the context of the situation it models
+
+sab:R_8FB4T_pocetna a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FB4T_velicina ; sab:vrednost "pocetna" ] ;
+    sab:meri lf:lc_6c340f89-4534-5ed4-acee-bb1e959071d4 .   # Interpret the initial value ... in the context of the situation it models

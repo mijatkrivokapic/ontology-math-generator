@@ -1,0 +1,47 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: HSF-IF.C.7.a, grafik linearne funkcije i preseci sa osama
+#################################################################
+
+sab:T_HSFIFC7a_preseci a sab:Sablon ;
+    rdfs:label "Preseci grafika linearne funkcije sa koordinatnim osama"@sr ;
+    sab:rgIme "lf_hsfifc7a_preseci" ;
+    sab:standard lf:std_HSF_IF_C_7_a ;
+    sab:implementacija "preseci" ;
+    sab:atributTezine sab:A_HSFIFC7a_oblik , sab:A_HSFIFC7a_presek ;
+    sab:atributKompetencije sab:K_HSFIFC7a_kontekst ;
+    sab:pravilo sab:R_HSFIFC7a_matematicki , sab:R_HSFIFC7a_realni ;
+    sab:situacija sab:S_rezervoar_voda , sab:S_sveca_visina , sab:S_baterija ;
+    sab:tekst
+        [ sab:kljuc "matematicki" ; sab:sadrzaj "Treba nacrtati grafik prave {jednacina}." ] ,
+        [ sab:kljuc "realni" ; sab:sadrzaj "{uvod} Veza između x ({imeX}, u {jedX}) i y ({imeY}, u {jedY}) data je jednačinom {jednacina}. Treba nacrtati grafik ove veze." ] ,
+        [ sab:kljuc "pitanje" ; sab:sadrzaj "U kojim tačkama grafik seče x-osu i y-osu?" ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Napiši obe tačke u obliku: (a, 0) i (0, b). Razlomak piši kao a/b." ] .
+
+sab:A_HSFIFC7a_oblik a sab:AtributTezine ;
+    rdfs:label "Oblik jednačine"@sr ;
+    sab:imePolja "oblik" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Iz oblika y = kx + n presek sa y-osom čita se direktno; u implicitnom obliku oba preseka se dobijaju zamenom x = 0 i y = 0, a učenici često pročitaju slobodan član kao presek sa y-osom."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "eksplicitni" ; rdfs:label "y = kx + n"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "implicitni" ; rdfs:label "ax + by = c"@sr ] .
+
+sab:A_HSFIFC7a_presek a sab:AtributTezine ;
+    rdfs:label "Presek sa x-osom"@sr ;
+    sab:imePolja "presek" ; sab:tipVrednosti "string" ; sab:redosled 2 ;
+    sab:obrazlozenje "Necela nula funkcije traži deljenje i rad sa razlomcima i ne može se pročitati sa celobrojne mreže."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "ceo" ; rdfs:label "presek sa x-osom je ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "razlomak" ; rdfs:label "presek sa x-osom nije ceo broj"@sr ] .
+
+sab:K_HSFIFC7a_kontekst a sab:AtributKompetencije ;
+    sab:imePolja "kontekst" ; sab:dozvoljeno "matematicki" , "realni" ; sab:podrazumevano "matematicki" .
+
+sab:R_HSFIFC7a_matematicki a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFIFC7a_kontekst ; sab:vrednost "matematicki" ] ;
+    sab:meri lf:lc_5ee603c3-6430-5a02-92ef-bc00f7cb1a6d .   # Graph linear functions from mathematical contexts, showing intercepts
+
+sab:R_HSFIFC7a_realni a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_HSFIFC7a_kontekst ; sab:vrednost "realni" ] ;
+    sab:meri lf:lc_67ef0ce9-3dbe-53c0-ac19-9baa91cba7bd .   # Graph linear functions from real-world contexts, showing intercepts

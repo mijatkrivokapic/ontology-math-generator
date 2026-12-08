@@ -1,0 +1,111 @@
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+# Šablon mora imati ime za Reasoning Gym, standard, implementaciju,
+# bar jedan atribut težine, bar jedan atribut kompetencije i bar jedno pravilo.
+sab:SablonOblik a sh:NodeShape ;
+    sh:targetClass sab:Sablon ;
+    sh:property [ sh:path sab:rgIme ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:pattern "^[a-z][a-z0-9_]*$" ; sh:message "rgIme mora biti jedno ime malim slovima, ciframa i _" ] ;
+    sh:property [ sh:path sab:standard ; sh:minCount 1 ; sh:class lf:Standard ] ;
+    sh:property [ sh:path sab:implementacija ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path sab:atributTezine ; sh:minCount 1 ; sh:class sab:AtributTezine ] ;
+    sh:property [ sh:path sab:atributKompetencije ; sh:minCount 1 ; sh:class sab:AtributKompetencije ] ;
+    sh:property [ sh:path sab:pravilo ; sh:minCount 1 ; sh:class sab:PraviloKompetencije ] .
+
+# Atribut težine: ime polja, obrazloženje i bar dva nivoa.
+sab:AtributTezineOblik a sh:NodeShape ;
+    sh:targetClass sab:AtributTezine ;
+    sh:property [ sh:path sab:imePolja ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path sab:tipVrednosti ; sh:minCount 1 ; sh:in ( "string" "integer" ) ] ;
+    sh:property [ sh:path sab:obrazlozenje ; sh:minCount 1 ;
+                  sh:message "Svaki atribut težine mora imati obrazloženje (zašto otežava zadatak)." ] ;
+    sh:property [ sh:path sab:nivo ; sh:minCount 2 ; sh:class sab:NivoAtributa ] .
+
+# Nivo: indeks ≥ 0 i tačno jedna vrednost.
+sab:NivoOblik a sh:NodeShape ;
+    sh:targetClass sab:NivoAtributa ;
+    sh:property [ sh:path sab:indeks ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ; sh:minInclusive 0 ] ;
+    sh:property [ sh:path sab:vrednost ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# Pravilo: bar jedan uslov (atribut kompetencije + vrednost) i veština iz grafa kompetencija.
+sab:PraviloOblik a sh:NodeShape ;
+    sh:targetClass sab:PraviloKompetencije ;
+    sh:property [ sh:path sab:uslov ; sh:minCount 1 ; sh:node sab:UslovOblik ] ;
+    sh:property [ sh:path sab:meri ; sh:minCount 1 ; sh:maxCount 1 ; sh:class lf:LearningComponent ;
+                  sh:message "Pravilo mora da meri learning component iz grafa kompetencija." ] .
+
+sab:UslovOblik a sh:NodeShape ;
+    sh:property [ sh:path sab:atribut ; sh:minCount 1 ; sh:maxCount 1 ; sh:class sab:AtributKompetencije ] ;
+    sh:property [ sh:path sab:vrednost ; sh:minCount 1 ] .
+
+# Pravilo sme da meri samo veštinu koja podržava standard šablona.
+sab:PraviloStandardOblik a sh:NodeShape ;
+    sh:targetClass sab:Sablon ;
+    sh:sparql [
+        sh:message "Pravilo {?p} meri veštinu {?lc} koja ne podržava standard šablona." ;
+        sh:select """
+            PREFIX sab: <https://example.org/linearne-funkcije/sabloni#>
+            PREFIX lf:  <https://example.org/linearne-funkcije/lc#>
+            SELECT $this ?p ?lc WHERE {
+                $this sab:pravilo ?p ; sab:standard ?s .
+                ?p sab:meri ?lc .
+                FILTER NOT EXISTS { ?lc lf:supports ?s }
+            }""" ] .
+
+# Uslov sme da koristi samo atribut kompetencije tog šablona i samo dozvoljenu vrednost.
+# (Da svaka kombinacija vrednosti ima bar jedno pravilo, proverava registracija u Python-u.)
+sab:UslovVrednostOblik a sh:NodeShape ;
+    sh:targetClass sab:Sablon ;
+    sh:sparql [
+        sh:message "Pravilo {?p}: vrednost \"{?v}\" nije dozvoljena vrednost atributa {?a} ili atribut ne pripada šablonu." ;
+        sh:select """
+            PREFIX sab: <https://example.org/linearne-funkcije/sabloni#>
+            SELECT $this ?p ?a ?v WHERE {
+                $this sab:pravilo ?p . ?p sab:uslov ?u . ?u sab:atribut ?a ; sab:vrednost ?v .
+                FILTER NOT EXISTS { $this sab:atributKompetencije ?a . ?a sab:dozvoljeno ?v }
+            }""" ] .
+
+# Scenario (šabloni sa više priča, npr. dve_tacke) mora imati sve delove teksta.
+sab:ScenarioOblik a sh:NodeShape ;
+    sh:targetClass sab:Scenario ;
+    sh:property [ sh:path sab:kontekst ; sh:minCount 1 ; sh:in ( "matematicki" "realni" ) ] ;
+    sh:property [ sh:path sab:smer ; sh:minCount 1 ; sh:in ( "raste" "opada" "oba" ) ] ;
+    sh:property [ sh:path sab:tekstTabela ; sh:minCount 1 ; sh:pattern "\\{tabela\\}" ] ;
+    sh:property [ sh:path sab:tekstOpis ; sh:minCount 1 ; sh:pattern "\\{x1\\}.*\\{y1\\}.*\\{x2\\}.*\\{y2\\}" ] ;
+    sh:property [ sh:path sab:pitanjeNagib ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:pitanjePocetna ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:pitanjeOba ; sh:minCount 1 ] .
+
+# Deo teksta: ključ i sadržaj.
+sab:TekstOblik a sh:NodeShape ;
+    sh:targetObjectsOf sab:tekst ;
+    sh:property [ sh:path sab:kljuc ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path sab:sadrzaj ; sh:minCount 1 ; sh:maxCount 1 ] .
+
+# Situacija: svi delovi potrebni za sklapanje rečenica.
+sab:SituacijaOblik a sh:NodeShape ;
+    sh:targetClass sab:Situacija ;
+    sh:property [ sh:path sab:kljuc ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+    sh:property [ sh:path sab:uvod ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:imeX ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:jedinicaX ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:imeY ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:jedinicaY ; sh:minCount 1 ] ;
+    sh:property [ sh:path sab:smer ; sh:minCount 1 ; sh:in ( "raste" "opada" ) ] ;
+    sh:property [ sh:path sab:proporcionalna ; sh:minCount 1 ; sh:datatype xsd:boolean ] ;
+    sh:property [ sh:path sab:maxX ; sh:minCount 1 ; sh:datatype xsd:integer ; sh:minExclusive 0 ] .
+
+# Šablon koji koristi zajedničke tekstove mora imati pitanje.
+sab:TekstPitanjeOblik a sh:NodeShape ;
+    sh:targetClass sab:Sablon ;
+    sh:sparql [
+        sh:message "Šablon ima delove teksta (sab:tekst), ali nijedan nema ključ \"pitanje\" ni \"pitanje_*\"." ;
+        sh:select """
+            PREFIX sab: <https://example.org/linearne-funkcije/sabloni#>
+            SELECT $this WHERE {
+                $this sab:tekst ?t .
+                FILTER NOT EXISTS { $this sab:tekst ?p . ?p sab:kljuc ?k . FILTER(STRSTARTS(?k, "pitanje")) }
+            }""" ] .

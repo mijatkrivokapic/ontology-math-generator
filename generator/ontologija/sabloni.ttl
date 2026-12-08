@@ -1,0 +1,300 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+
+<https://example.org/linearne-funkcije/sabloni> a owl:Ontology ;
+    owl:imports <https://example.org/linearne-funkcije/lc> ;
+    rdfs:comment "Šabloni zadataka povezani sa kompetencijama iz Learning Commons podgrafa. Težina je strukturna: zadaje se nivoima atributa šablona."@sr .
+
+#################################################################
+# Rečnik
+#################################################################
+
+sab:Sablon a owl:Class ;
+    rdfs:label "Šablon zadatka"@sr ;
+    rdfs:comment "Opis jedne familije zadataka: koje kompetencije meri, koji atributi određuju težinu i kako se zadatak formuliše. Biranje brojeva i sklapanje zadatka izvršava Python modul naveden u sab:implementacija."@sr .
+
+sab:AtributTezine a owl:Class ;
+    rdfs:label "Atribut težine"@sr ;
+    rdfs:comment "Strukturno svojstvo zadatka koje menja težinu, ali ne i kompetenciju. Postaje atribut Reasoning Gym kurikuluma."@sr .
+
+sab:NivoAtributa a owl:Class ;
+    rdfs:label "Nivo atributa težine"@sr .
+
+sab:AtributKompetencije a owl:Class ;
+    rdfs:label "Atribut kompetencije"@sr ;
+    rdfs:comment "Svojstvo zadatka koje menja koju kompetenciju zadatak meri (red Q-matice). Nije deo kurikuluma."@sr .
+
+sab:PraviloKompetencije a owl:Class ;
+    rdfs:label "Pravilo kompetencije"@sr ;
+    rdfs:comment "Ako zadatak ispunjava sve uslove pravila (sab:uslov), meri learning component iz sab:meri."@sr .
+
+sab:Uslov a owl:Class ;
+    rdfs:label "Uslov pravila"@sr ;
+    rdfs:comment "Atribut kompetencije (sab:atribut) ima jednu od vrednosti iz sab:vrednost."@sr .
+
+sab:uslov a owl:ObjectProperty ; rdfs:domain sab:PraviloKompetencije ; rdfs:range sab:Uslov .
+sab:atribut a owl:ObjectProperty ; rdfs:domain sab:Uslov ; rdfs:range sab:AtributKompetencije .
+
+sab:Scenario a owl:Class ;
+    rdfs:label "Scenario (formulacija zadatka)"@sr .
+
+sab:Ogranicenje a owl:Class ;
+    rdfs:label "Ograničenje parametara"@sr .
+
+sab:Nekompatibilnost a owl:Class ;
+    rdfs:label "Nekompatibilni nivoi"@sr ;
+    rdfs:comment "Kombinacija nivoa dva atributa težine koja ne može da da zadatak."@sr .
+
+sab:meri a owl:ObjectProperty ; rdfs:label "meri kompetenciju"@sr ; rdfs:range lf:LearningComponent .
+sab:standard a owl:ObjectProperty ; rdfs:range lf:Standard .
+sab:atributTezine a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:AtributTezine .
+sab:atributKompetencije a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:AtributKompetencije .
+sab:nivo a owl:ObjectProperty ; rdfs:domain sab:AtributTezine ; rdfs:range sab:NivoAtributa .
+sab:pravilo a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:PraviloKompetencije .
+sab:scenario a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:Scenario .
+sab:ogranicenje a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:Ogranicenje .
+sab:nekompatibilnost a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:Nekompatibilnost .
+
+#################################################################
+# Šablon: 8.F.B.4, nagib i početna vrednost iz dve tačke
+#################################################################
+
+sab:T_8FB4_dve_tacke a sab:Sablon ;
+    rdfs:label "Nagib i početna vrednost linearne funkcije iz dve tačke"@sr ;
+    sab:rgIme "lf_8fb4_dve_tacke" ;
+    sab:standard lf:std_8_F_B_4 ;
+    sab:implementacija "dve_tacke" ;
+    sab:atributTezine sab:A_vrsta_nagiba , sab:A_polozaj_tacaka , sab:A_opseg ;
+    sab:atributKompetencije sab:K_kontekst , sab:K_reprezentacija , sab:K_trazi ;
+    sab:pravilo sab:P1 , sab:P2 , sab:P3 , sab:P4 , sab:P5 , sab:P6 , sab:P7 , sab:P8 , sab:P9 ;
+    sab:scenario sab:S_matematicki , sab:S_taksi , sab:S_lift , sab:S_rezervoar , sab:S_sveca ;
+    sab:ogranicenje sab:O_nagib_nije_nula , sab:O_razlicite_tacke , sab:O_celobrojne_tacke , sab:O_u_opsegu , sab:O_realni_nenegativno ;
+    sab:nekompatibilnost sab:N_razlomak_uzastopni .
+
+# ---------- Atributi težine (postaju atributi RG kurikuluma) ----------
+
+sab:A_vrsta_nagiba a sab:AtributTezine ;
+    rdfs:label "Vrsta nagiba"@sr ;
+    sab:imePolja "vrsta_nagiba" ;
+    sab:tipVrednosti "string" ;
+    sab:redosled 1 ;
+    sab:obrazlozenje "Negativan nagib izaziva grešku znaka (Eedi: \"Believes a downward line has a positive gradient\"); razlomljen nagib traži rad sa razlomcima i deljenje promena (Birgin 2012). Rad sa razlomcima nije veština u podgrafu, pa ne menja red Q-matice."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "ceo_pozitivan" ; rdfs:label "pozitivan ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "ceo_negativan" ; rdfs:label "negativan ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "razlomak_pozitivan" ; rdfs:label "pozitivan razlomak"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 3 ; sab:vrednost "razlomak_negativan" ; rdfs:label "negativan razlomak"@sr ] .
+
+sab:A_polozaj_tacaka a sab:AtributTezine ;
+    rdfs:label "Položaj datih tačaka"@sr ;
+    sab:imePolja "polozaj_tacaka" ;
+    sab:tipVrednosti "string" ;
+    sab:redosled 2 ;
+    sab:obrazlozenje "Kada je data tačka (0, n), početna vrednost se čita direktno. Uzastopni x vode ka grešci \"nagib = promena y\" (Eedi: \"Believes gradient = change in y\", \"Assumes that values in a table are consecutive\"). Obrnut redosled tačaka izaziva grešku znaka pri oduzimanju."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "na_y_osi" ; rdfs:label "prva tačka je (0, n)"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "uzastopni_x" ; rdfs:label "x se razlikuju za 1, nijedna tačka nije na y-osi"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "razmaknuti_x" ; rdfs:label "x se razlikuju za bar 2, rastući redosled"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 3 ; sab:vrednost "obrnut_redosled" ; rdfs:label "prva navedena tačka ima veći x, razlika bar 2"@sr ] .
+
+sab:A_opseg a sab:AtributTezine ;
+    rdfs:label "Opseg koordinata"@sr ;
+    sab:imePolja "opseg" ;
+    sab:tipVrednosti "integer" ;
+    sab:redosled 3 ;
+    sab:obrazlozenje "Veće vrednosti povećavaju računski deo zadatka, a ne menjaju potrebne veštine."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 6 ; rdfs:label "|x|, |y| ≤ 6"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 10 ; rdfs:label "|x|, |y| ≤ 10"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 20 ; rdfs:label "|x|, |y| ≤ 20"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 3 ; sab:vrednost 50 ; rdfs:label "|x|, |y| ≤ 50"@sr ] .
+
+sab:N_razlomak_uzastopni a sab:Nekompatibilnost ;
+    rdfs:comment "Ako se x razlikuju za 1, nagib je jednak promeni y i uvek je ceo broj."@sr ;
+    sab:atribut1 sab:A_vrsta_nagiba ; sab:nivo1 2 , 3 ;
+    sab:atribut2 sab:A_polozaj_tacaka ; sab:nivo2 1 .
+
+# ---------- Atributi kompetencije (određuju red Q-matice) ----------
+
+sab:K_kontekst a sab:AtributKompetencije ;
+    sab:imePolja "kontekst" ; sab:dozvoljeno "matematicki" , "realni" ; sab:podrazumevano "matematicki" .
+
+sab:K_reprezentacija a sab:AtributKompetencije ;
+    sab:imePolja "reprezentacija" ; sab:dozvoljeno "tabela" , "opis" ; sab:podrazumevano "tabela" .
+
+sab:K_trazi a sab:AtributKompetencije ;
+    sab:imePolja "trazi" ; sab:dozvoljeno "nagib" , "pocetna" , "oba" ; sab:podrazumevano "oba" .
+
+# ---------- Pravila kompetencije ----------
+# Pravilo važi kada su ispunjeni svi njegovi uslovi; uslov kaže da atribut kompetencije
+# ima jednu od navedenih vrednosti. "oba" ispunjava pravila i za nagib i za početnu vrednost,
+# pa zadatak dobija dve kompetencije.
+
+sab:P1 a sab:PraviloKompetencije ; sab:velicina "nagib" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "matematicki" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "tabela" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "nagib" , "oba" ] ;
+    sab:meri lf:lc_e1ce9802-e05b-541d-ae86-641087a49faf .
+sab:P2 a sab:PraviloKompetencije ; sab:velicina "pocetna" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "matematicki" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "tabela" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "pocetna" , "oba" ] ;
+    sab:meri lf:lc_5f3a9252-5252-54ed-9c00-f4c910b3b9a4 .
+sab:P3 a sab:PraviloKompetencije ; sab:velicina "nagib" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "matematicki" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "opis" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "nagib" , "oba" ] ;
+    sab:meri lf:lc_1944c542-6fe1-5883-beee-d6fe87cc5e7f .
+sab:P4 a sab:PraviloKompetencije ; sab:velicina "pocetna" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "matematicki" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "opis" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "pocetna" , "oba" ] ;
+    sab:meri lf:lc_411f2a23-973d-5338-9a16-93f6c252b221 .
+sab:P5 a sab:PraviloKompetencije ; sab:velicina "nagib" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "tabela" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "nagib" , "oba" ] ;
+    sab:meri lf:lc_c6f0747b-6ee8-5e35-95d9-d25d8f5debc6 .
+sab:P6 a sab:PraviloKompetencije ; sab:velicina "pocetna" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "tabela" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "pocetna" , "oba" ] ;
+    sab:meri lf:lc_443d082c-df90-5586-8d15-fc375f4a8b4f .
+sab:P7 a sab:PraviloKompetencije ; sab:velicina "nagib" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "opis" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "nagib" , "oba" ] ;
+    sab:meri lf:lc_dd4d95c3-4e5b-511f-b490-f0bf52638e99 .
+sab:P8 a sab:PraviloKompetencije ; sab:velicina "pocetna" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_reprezentacija ; sab:vrednost "opis" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "pocetna" , "oba" ] ;
+    sab:meri lf:lc_c8e759d8-4ed5-597d-a8ae-6a20147a354d .
+
+# Zadatak u realnom kontekstu koji traži i nagib i početnu vrednost traži ceo model y = kx + n.
+sab:P9 a sab:PraviloKompetencije ; sab:velicina "model" ;
+    sab:uslov [ sab:atribut sab:K_kontekst ; sab:vrednost "realni" ] ,
+              [ sab:atribut sab:K_trazi ; sab:vrednost "oba" ] ;
+    sab:meri lf:lc_dab9e9b0-faa3-5080-9f2e-ac82c0ba0346 .   # Model a linear relationship between two quantities with a function
+
+# ---------- Ograničenja (implementacija ih proverava po oznaci) ----------
+
+sab:O_nagib_nije_nula a sab:Ogranicenje ; sab:oznaka "nagib_nije_nula" ; rdfs:comment "k ≠ 0 (horizontalna prava nije u ovom šablonu)."@sr .
+sab:O_razlicite_tacke a sab:Ogranicenje ; sab:oznaka "razlicite_tacke" ; rdfs:comment "x1 ≠ x2."@sr .
+sab:O_celobrojne_tacke a sab:Ogranicenje ; sab:oznaka "celobrojne_tacke" ; rdfs:comment "Koordinate obe tačke su celi brojevi; n može biti razlomak."@sr .
+sab:O_u_opsegu a sab:Ogranicenje ; sab:oznaka "u_opsegu" ; rdfs:comment "|x|, |y| ≤ opseg za obe tačke."@sr .
+sab:O_realni_nenegativno a sab:Ogranicenje ; sab:oznaka "realni_nenegativno" ; rdfs:comment "U realnom kontekstu x ≥ 0, y ≥ 0 i n ≥ 0 (vreme, put, količina)."@sr .
+
+# ---------- Scenariji (formulacije) ----------
+# Mesta za umetanje: {x1} {y1} {x2} {y2}; {tabela} je tabela sa dve vrste.
+
+sab:S_matematicki a sab:Scenario ;
+    sab:kontekst "matematicki" ; sab:smer "oba" ;
+    sab:zaglavljeX "x" ; sab:zaglavljeY "f(x)" ;
+    sab:tekstTabela "Linearna funkcija f(x) = kx + n data je tabelom:\n\n{tabela}" ;
+    sab:tekstOpis "Linearna funkcija f(x) = kx + n za x = {x1} ima vrednost {y1}, a za x = {x2} ima vrednost {y2}." ;
+    sab:pitanjeNagib "Odredi nagib k." ;
+    sab:pitanjePocetna "Odredi početnu vrednost n." ;
+    sab:pitanjeOba "Odredi nagib k i početnu vrednost n." .
+
+sab:S_taksi a sab:Scenario ;
+    sab:kontekst "realni" ; sab:smer "raste" ;
+    sab:zaglavljeX "Pređeni put (km)" ; sab:zaglavljeY "Cena (EUR)" ;
+    sab:tekstTabela "Cena taksi vožnje zavisi linearno od pređenog puta. U tabeli su date cene za dve vožnje:\n\n{tabela}" ;
+    sab:tekstOpis "Cena taksi vožnje zavisi linearno od pređenog puta. Vožnja od {x1} km košta {y1} EUR, a vožnja od {x2} km košta {y2} EUR." ;
+    sab:pitanjeNagib "Kolika je stopa promene cene, u EUR po kilometru?" ;
+    sab:pitanjePocetna "Kolika je početna cena vožnje, za 0 km?" ;
+    sab:pitanjeOba "Kolika je stopa promene cene (EUR po kilometru) i kolika je početna cena vožnje (za 0 km)?" .
+
+sab:S_lift a sab:Scenario ;
+    sab:kontekst "realni" ; sab:smer "raste" ;
+    sab:zaglavljeX "Vreme (s)" ; sab:zaglavljeY "Visina (m)" ;
+    sab:tekstTabela "Lift se penje stalnom brzinom. U tabeli je prikazana njegova visina u dva trenutka:\n\n{tabela}" ;
+    sab:tekstOpis "Lift se penje stalnom brzinom. Posle {x1} s nalazi se na visini od {y1} m, a posle {x2} s na visini od {y2} m." ;
+    sab:pitanjeNagib "Kolika je stopa promene visine lifta, u metrima po sekundi?" ;
+    sab:pitanjePocetna "Na kojoj visini je lift bio na početku, posle 0 s?" ;
+    sab:pitanjeOba "Kolika je stopa promene visine lifta (metara po sekundi) i na kojoj visini je lift bio na početku?" .
+
+sab:S_rezervoar a sab:Scenario ;
+    sab:kontekst "realni" ; sab:smer "opada" ;
+    sab:zaglavljeX "Vreme (h)" ; sab:zaglavljeY "Voda (l)" ;
+    sab:tekstTabela "Iz rezervoara ravnomerno ističe voda. U tabeli je prikazana količina vode u dva trenutka:\n\n{tabela}" ;
+    sab:tekstOpis "Iz rezervoara ravnomerno ističe voda. Posle {x1} h u rezervoaru je {y1} l vode, a posle {x2} h {y2} l." ;
+    sab:pitanjeNagib "Kolika je stopa promene količine vode, u litrima po satu?" ;
+    sab:pitanjePocetna "Koliko je vode bilo u rezervoaru na početku, posle 0 h?" ;
+    sab:pitanjeOba "Kolika je stopa promene količine vode (litara po satu) i koliko je vode bilo na početku?" .
+
+sab:S_sveca a sab:Scenario ;
+    sab:kontekst "realni" ; sab:smer "opada" ;
+    sab:zaglavljeX "Vreme (h)" ; sab:zaglavljeY "Visina sveće (cm)" ;
+    sab:tekstTabela "Sveća gori ravnomerno. U tabeli je prikazana njena visina u dva trenutka:\n\n{tabela}" ;
+    sab:tekstOpis "Sveća gori ravnomerno. Posle {x1} h visoka je {y1} cm, a posle {x2} h {y2} cm." ;
+    sab:pitanjeNagib "Kolika je stopa promene visine sveće, u centimetrima po satu?" ;
+    sab:pitanjePocetna "Kolika je bila visina sveće na početku, posle 0 h?" ;
+    sab:pitanjeOba "Kolika je stopa promene visine sveće (cm po satu) i kolika je bila njena visina na početku?" .
+
+# ---------- Format odgovora ----------
+
+sab:T_8FB4_dve_tacke
+    sab:uputstvoNagib "Napiši odgovor u obliku: k = <broj>. Razlomak piši kao a/b." ;
+    sab:uputstvoPocetna "Napiši odgovor u obliku: n = <broj>. Razlomak piši kao a/b." ;
+    sab:uputstvoOba "Napiši odgovor u obliku: k = <broj>, n = <broj>. Razlomak piši kao a/b." ;
+    sab:uputstvoZnakRealni "Ako veličina opada, stopa promene je negativna." .
+
+#################################################################
+# Šablon: 8.F.A.1, da li je relacija funkcija
+#################################################################
+
+sab:T_8FA1_funkcija a sab:Sablon ;
+    rdfs:label "Da li je relacija funkcija"@sr ;
+    sab:rgIme "lf_8fa1_funkcija" ;
+    sab:standard lf:std_8_F_A_1 ;
+    sab:implementacija "funkcija_ili_ne" ;
+    sab:atributTezine sab:A_zamka , sab:A_broj_parova ;
+    sab:atributKompetencije sab:K_prikaz ;
+    sab:pravilo sab:F1 , sab:F2 ;
+    sab:tekstTabela "Relacija je data tabelom:\n\n{tabela}" ;
+    sab:tekstParovi "Grafik relacije čine tačke {parovi}." ;
+    sab:pitanje "Da li je y funkcija od x?" ;
+    sab:uputstvo "Odgovori sa: da ili ne." .
+
+# ---------- Atributi težine ----------
+
+sab:A_zamka a sab:AtributTezine ;
+    rdfs:label "Zamka u parovima"@sr ;
+    sab:imePolja "zamka" ;
+    sab:tipVrednosti "string" ;
+    sab:redosled 1 ;
+    sab:obrazlozenje "Česte zablude: da funkcija ne sme imati isti izlaz za različite ulaze i da ponovljen ulaz uvek znači da relacija nije funkcija, čak i kada je ponovljen ceo par. Ponovljeni ulazi jedan do drugog lako se uočavaju. Ovo je didaktička pretpostavka; nije preuzeta iz Eedi baze."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "nema_zamke" ;
+               rdfs:label "funkcija: svi x i svi y različiti; nije funkcija: ponovljeni x stoje jedan do drugog"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "isti_y" ;
+               rdfs:label "funkcija: dva različita x imaju isti y; nije funkcija: ponovljeni x nisu jedan do drugog"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "isti_par" ;
+               rdfs:label "funkcija: isti par naveden dvaput; nije funkcija: ponovljeni x razdvojeni i dva različita x imaju isti y"@sr ] .
+
+sab:A_broj_parova a sab:AtributTezine ;
+    rdfs:label "Broj parova"@sr ;
+    sab:imePolja "broj_parova" ;
+    sab:tipVrednosti "integer" ;
+    sab:redosled 2 ;
+    sab:obrazlozenje "Više parova znači više poređenja ulaza, pa je ponavljanje teže uočiti."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 3 ; rdfs:label "3 para"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 5 ; rdfs:label "5 parova"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 7 ; rdfs:label "7 parova"@sr ] .
+
+# ---------- Atribut kompetencije ----------
+
+sab:K_prikaz a sab:AtributKompetencije ;
+    sab:imePolja "prikaz" ; sab:dozvoljeno "tabela" , "parovi" ; sab:podrazumevano "tabela" .
+
+# ---------- Pravila kompetencije ----------
+
+sab:F1 a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_prikaz ; sab:vrednost "tabela" ] ;
+    sab:meri lf:lc_f50b9fed-bce3-5365-a39c-188686c9b2c1 .   # "...assigns exactly one output to every input"
+
+sab:F2 a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_prikaz ; sab:vrednost "parovi" ] ;
+    sab:meri lf:lc_d37fc186-0516-5779-9949-4b14f28cafa2 .   # "...its graph is the set of ordered pairs (x, y)..."

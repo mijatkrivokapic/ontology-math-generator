@@ -1,0 +1,56 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: 8.EE.B.6, jednačina prave sa grafika i trouglovi nagiba
+#################################################################
+
+sab:T_8EEB6_jednacina_prave a sab:Sablon ;
+    rdfs:label "Jednačina prave sa grafika (y = mx, y = mx + b) i slični trouglovi nagiba"@sr ;
+    sab:rgIme "lf_8eeb6_jednacina_prave" ;
+    sab:standard lf:std_8_EE_B_6 ;
+    sab:implementacija "jednacina_prave" ;
+    sab:atributTezine sab:A_8EEB6_nagib , sab:A_8EEB6_opseg ;
+    sab:atributKompetencije sab:K_8EEB6_zadatak ;
+    sab:pravilo sab:R_8EEB6_kroz_pocetak , sab:R_8EEB6_van_pocetka , sab:R_8EEB6_trouglovi ;
+    sab:tekst
+        [ sab:kljuc "kroz_pocetak" ; sab:sadrzaj "Na grafiku je nacrtana prava koja prolazi kroz koordinatni početak i kroz označenu tačku {tacka}." ] ,
+        [ sab:kljuc "van_pocetka" ; sab:sadrzaj "Na grafiku je nacrtana prava koja seče y-osu u tački {presek} i prolazi kroz označenu tačku {tacka}." ] ,
+        [ sab:kljuc "trouglovi" ; sab:sadrzaj "Prava na grafiku {smer}. Ispod nje su nacrtana dva pravougla trougla nagiba: hipotenuza svakog leži na pravoj, a katete su paralelne osama. Prvi trougao ima horizontalnu katetu dužine {a} i vertikalnu katetu dužine {b}. Drugi trougao ima horizontalnu katetu dužine {c}." ] ,
+        [ sab:kljuc "pitanje_jednacina" ; sab:sadrzaj "Napiši jednačinu ove prave." ] ,
+        [ sab:kljuc "pitanje_trouglovi" ; sab:sadrzaj "Kolika je dužina vertikalne katete drugog trougla?" ] ,
+        [ sab:kljuc "uputstvo_mx" ; sab:sadrzaj "Napiši odgovor u obliku: y = mx. Razlomak piši kao a/b." ] ,
+        [ sab:kljuc "uputstvo_mxb" ; sab:sadrzaj "Napiši odgovor u obliku: y = mx + b. Razlomak piši kao a/b." ] ,
+        [ sab:kljuc "uputstvo_broj" ; sab:sadrzaj "Napiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b." ] .
+
+sab:A_8EEB6_nagib a sab:AtributTezine ;
+    rdfs:label "Vrsta nagiba"@sr ;
+    sab:imePolja "nagib" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Negativan nagib izaziva grešku znaka (Eedi: \"Believes a downward line has a positive gradient\"); razlomljen nagib traži deljenje promena i rad sa razlomcima."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "ceo_pozitivan" ; rdfs:label "pozitivan ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "ceo_negativan" ; rdfs:label "negativan ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "razlomak" ; rdfs:label "razlomak, pozitivan ili negativan"@sr ] .
+
+sab:A_8EEB6_opseg a sab:AtributTezine ;
+    rdfs:label "Veličina brojeva"@sr ;
+    sab:imePolja "opseg" ; sab:tipVrednosti "integer" ; sab:redosled 2 ;
+    sab:obrazlozenje "Veći brojevi povećavaju računski deo zadatka, a ne menjaju potrebne veštine."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 6 ; rdfs:label "svi brojevi ≤ 6"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 12 ; rdfs:label "najveći broj između 7 i 12"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 30 ; rdfs:label "najveći broj između 13 i 30"@sr ] .
+
+sab:K_8EEB6_zadatak a sab:AtributKompetencije ;
+    sab:imePolja "zadatak" ; sab:dozvoljeno "kroz_pocetak" , "van_pocetka" , "slicni_trouglovi" ; sab:podrazumevano "van_pocetka" .
+
+sab:R_8EEB6_kroz_pocetak a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8EEB6_zadatak ; sab:vrednost "kroz_pocetak" ] ;
+    sab:meri lf:lc_c931c413-a900-5840-9634-597c5ba0dfdc .   # Write the equation y = mx for a line graphed through the origin
+
+sab:R_8EEB6_van_pocetka a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8EEB6_zadatak ; sab:vrednost "van_pocetka" ] ;
+    sab:meri lf:lc_3e7febf4-233b-564a-8db2-a612fc5e3de5 .   # Write the equation y = mx + b for a line graphed not through the origin
+
+sab:R_8EEB6_trouglovi a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8EEB6_zadatak ; sab:vrednost "slicni_trouglovi" ] ;
+    sab:meri lf:lc_650c0c11-6bac-5dfd-b42b-93aef8079aef .   # Use similar triangles to explain why the slope ... is consistent

@@ -1,0 +1,61 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: 8.EE.B.5, proporcionalne veze
+#################################################################
+
+sab:T_8EEB5_proporcionalnost a sab:Sablon ;
+    rdfs:label "Proporcionalna veza: grafik, jedinična stopa i poređenje"@sr ;
+    sab:rgIme "lf_8eeb5_proporcionalnost" ;
+    sab:standard lf:std_8_EE_B_5 ;
+    sab:implementacija "proporcionalnost" ;
+    sab:atributTezine sab:A_8EEB5_stopa , sab:A_8EEB5_opseg ;
+    sab:atributKompetencije sab:K_8EEB5_zadatak ;
+    sab:pravilo sab:R_8EEB5_grafik , sab:R_8EEB5_stopa , sab:R_8EEB5_poredjenje ;
+    sab:situacija sab:S_slavina , sab:S_stampac , sab:S_kisa ;
+    sab:tekst
+        [ sab:kljuc "uvod" ; sab:sadrzaj "{uvod} Neka je x {imeX} (u {jedX}), a y {imeY} (u {jedY}); y je proporcionalno sa x." ] ,
+        [ sab:kljuc "par" ; sab:sadrzaj "Za {x} {jedX} {imeY} iznosi {y} {jedY}." ] ,
+        [ sab:kljuc "grafik_kroz" ; sab:sadrzaj "Grafik ove veze je prava kroz koordinatni početak i tačku {tacka}." ] ,
+        [ sab:kljuc "veza_a" ; sab:sadrzaj "Veza A data je tabelom:\n\n{tabela}" ] ,
+        [ sab:kljuc "veza_b_jednacina" ; sab:sadrzaj "Veza B data je jednačinom y = {k}x." ] ,
+        [ sab:kljuc "veza_b_opis" ; sab:sadrzaj "Veza B: {veza}" ] ,
+        [ sab:kljuc "pitanje_grafik" ; sab:sadrzaj "Koja od sledećih tačaka leži na grafiku ove veze?" ] ,
+        [ sab:kljuc "pitanje_stopa" ; sab:sadrzaj "Kolika je jedinična stopa, odnosno nagib grafika, u {jedY} po {jedX}?" ] ,
+        [ sab:kljuc "pitanje_poredjenje" ; sab:sadrzaj "Koja veza ima veću jediničnu stopu, A ili B?" ] ,
+        [ sab:kljuc "uputstvo_broj" ; sab:sadrzaj "Napiši odgovor u obliku: Odgovor: <broj>. Razlomak piši kao a/b." ] ,
+        [ sab:kljuc "uputstvo_slovo" ; sab:sadrzaj "Odgovori slovom tačne ponude." ] ,
+        [ sab:kljuc "uputstvo_ab" ; sab:sadrzaj "Odgovori sa: A ili B." ] .
+
+sab:A_8EEB5_stopa a sab:AtributTezine ;
+    rdfs:label "Vrsta jedinične stope"@sr ;
+    sab:imePolja "stopa" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Necela stopa traži deljenje sa ostatkom i rad sa decimalnim brojevima ili razlomcima; učenici često računaju x/y umesto y/x kada količnik nije ceo broj. Rad sa razlomcima nije veština ovog podgrafa, pa ne menja red Q-matice."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "ceo" ; rdfs:label "stopa je ceo broj"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "decimalan" ; rdfs:label "stopa je decimalan broj (npr. 2,5)"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "razlomak" ; rdfs:label "stopa je razlomak bez konačnog decimalnog zapisa (npr. 4/3)"@sr ] .
+
+sab:A_8EEB5_opseg a sab:AtributTezine ;
+    rdfs:label "Veličina brojeva"@sr ;
+    sab:imePolja "opseg" ; sab:tipVrednosti "integer" ; sab:redosled 2 ;
+    sab:obrazlozenje "Veći brojevi povećavaju računski deo zadatka, a ne menjaju potrebne veštine."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost 10 ; rdfs:label "svi brojevi ≤ 10"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost 50 ; rdfs:label "najveći broj između 11 i 50"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost 200 ; rdfs:label "najveći broj između 51 i 200"@sr ] .
+
+sab:K_8EEB5_zadatak a sab:AtributKompetencije ;
+    sab:imePolja "zadatak" ; sab:dozvoljeno "grafik" , "stopa" , "poredjenje" ; sab:podrazumevano "stopa" .
+
+sab:R_8EEB5_grafik a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8EEB5_zadatak ; sab:vrednost "grafik" ] ;
+    sab:meri lf:lc_0edaa02c-0e8e-5b84-a494-665b641dba4b .   # Graph proportional relationships
+
+sab:R_8EEB5_stopa a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8EEB5_zadatak ; sab:vrednost "stopa" ] ;
+    sab:meri lf:lc_c7ca6f31-ac92-53a4-aa20-6cd3ccb6b797 .   # Interpret the slope ... as the unit rate
+
+sab:R_8EEB5_poredjenje a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8EEB5_zadatak ; sab:vrednost "poredjenje" ] ;
+    sab:meri lf:lc_fbbff3cd-ef58-5383-ab5a-94c445fcd933 .   # Compare two proportional relationships ...

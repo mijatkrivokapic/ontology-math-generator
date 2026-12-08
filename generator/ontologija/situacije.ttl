@@ -1,0 +1,83 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# Situacije iz stvarnog života, zajedničke za više šablona.
+# Šablon bira situacije preko sab:situacija; modul od njih sklapa rečenice.
+#   imeX, imeY   = naziv veličine u nominativu ("pređeni put", "cena vožnje")
+#   smer         = raste | opada (znak stope promene)
+#   proporcionalna = true ako je početna vrednost 0 (y = kx)
+#   maxX         = najveća razumna vrednost x
+#################################################################
+
+sab:Situacija a owl:Class ;
+    rdfs:label "Situacija iz stvarnog života"@sr ;
+    rdfs:comment "Dve veličine koje su u linearnoj vezi; služi za zadatke u realnom kontekstu."@sr .
+
+sab:situacija a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:Situacija .
+sab:tekst a owl:ObjectProperty ; rdfs:domain sab:Sablon ; rdfs:range sab:Tekst .
+sab:Tekst a owl:Class ; rdfs:label "Deo teksta zadatka"@sr ;
+    rdfs:comment "Par ključ–sadržaj; modul implementacije bira deo teksta po ključu. Mesta za umetanje su u vitičastim zagradama."@sr .
+
+sab:S_taksi_cena a sab:Situacija ; sab:kljuc "taksi" ;
+    sab:uvod "Cena taksi vožnje zavisi od pređenog puta." ;
+    sab:imeX "pređeni put" ; sab:jedinicaX "km" ; sab:imeY "cena vožnje" ; sab:jedinicaY "EUR" ;
+    sab:smer "raste" ; sab:proporcionalna false ; sab:maxX 30 .
+
+sab:S_telefon a sab:Situacija ; sab:kljuc "telefon" ;
+    sab:uvod "Mesečni račun za telefon zavisi od broja potrošenih minuta." ;
+    sab:imeX "broj minuta" ; sab:jedinicaX "min" ; sab:imeY "iznos računa" ; sab:jedinicaY "EUR" ;
+    sab:smer "raste" ; sab:proporcionalna false ; sab:maxX 300 .
+
+sab:S_bazen a sab:Situacija ; sab:kljuc "bazen" ;
+    sab:uvod "Bazen se ravnomerno puni vodom." ;
+    sab:imeX "vreme" ; sab:jedinicaX "h" ; sab:imeY "količina vode" ; sab:jedinicaY "m³" ;
+    sab:smer "raste" ; sab:proporcionalna false ; sab:maxX 24 .
+
+sab:S_rezervoar_voda a sab:Situacija ; sab:kljuc "rezervoar" ;
+    sab:uvod "Iz rezervoara ravnomerno ističe voda." ;
+    sab:imeX "vreme" ; sab:jedinicaX "h" ; sab:imeY "količina vode" ; sab:jedinicaY "l" ;
+    sab:smer "opada" ; sab:proporcionalna false ; sab:maxX 24 .
+
+sab:S_sveca_visina a sab:Situacija ; sab:kljuc "sveca" ;
+    sab:uvod "Sveća ravnomerno gori." ;
+    sab:imeX "vreme" ; sab:jedinicaX "h" ; sab:imeY "visina sveće" ; sab:jedinicaY "cm" ;
+    sab:smer "opada" ; sab:proporcionalna false ; sab:maxX 12 .
+
+sab:S_gorivo a sab:Situacija ; sab:kljuc "gorivo" ;
+    sab:uvod "Automobil tokom vožnje ravnomerno troši gorivo." ;
+    sab:imeX "pređeni put" ; sab:jedinicaX "km" ; sab:imeY "količina goriva u rezervoaru" ; sab:jedinicaY "l" ;
+    sab:smer "opada" ; sab:proporcionalna false ; sab:maxX 600 .
+
+sab:S_slavina a sab:Situacija ; sab:kljuc "slavina" ;
+    sab:uvod "Iz slavine ravnomerno teče voda." ;
+    sab:imeX "vreme" ; sab:jedinicaX "min" ; sab:imeY "količina istekle vode" ; sab:jedinicaY "l" ;
+    sab:smer "raste" ; sab:proporcionalna true ; sab:maxX 200 .
+
+sab:S_stampac a sab:Situacija ; sab:kljuc "stampac" ;
+    sab:uvod "Štampač štampa stalnom brzinom." ;
+    sab:imeX "vreme" ; sab:jedinicaX "min" ; sab:imeY "broj odštampanih stranica" ; sab:jedinicaY "stranica" ;
+    sab:smer "raste" ; sab:proporcionalna true ; sab:maxX 200 .
+
+sab:S_kisa a sab:Situacija ; sab:kljuc "kisa" ;
+    sab:uvod "Kiša pada ravnomerno." ;
+    sab:imeX "vreme" ; sab:jedinicaX "h" ; sab:imeY "količina padavina" ; sab:jedinicaY "mm" ;
+    sab:smer "raste" ; sab:proporcionalna true ; sab:maxX 48 .
+
+# Situacije sa nelinearnom promenom (prosečna brzina promene).
+sab:S_temperatura a sab:Situacija ; sab:kljuc "temperatura" ;
+    sab:uvod "Temperatura vazduha merena je tokom dana; x je broj časova od početka merenja." ;
+    sab:imeX "vreme" ; sab:jedinicaX "h" ; sab:imeY "temperatura vazduha" ; sab:jedinicaY "°C" ;
+    sab:smer "raste" ; sab:proporcionalna false ; sab:maxX 12 .
+
+sab:S_lopta a sab:Situacija ; sab:kljuc "lopta" ;
+    sab:uvod "Lopta je bačena uvis; x je vreme od bacanja." ;
+    sab:imeX "vreme" ; sab:jedinicaX "s" ; sab:imeY "visina lopte" ; sab:jedinicaY "m" ;
+    sab:smer "raste" ; sab:proporcionalna false ; sab:maxX 6 .
+
+sab:S_baterija a sab:Situacija ; sab:kljuc "baterija" ;
+    sab:uvod "Baterija telefona se ravnomerno prazni." ;
+    sab:imeX "vreme" ; sab:jedinicaX "h" ; sab:imeY "napunjenost baterije" ; sab:jedinicaY "%" ;
+    sab:smer "opada" ; sab:proporcionalna false ; sab:maxX 48 .

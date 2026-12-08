@@ -1,0 +1,48 @@
+@prefix sab:  <https://example.org/linearne-funkcije/sabloni#> .
+@prefix lf:   <https://example.org/linearne-funkcije/lc#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+#################################################################
+# Šablon: 8.F.A.3, da li je funkcija linearna
+#################################################################
+
+sab:T_8FA3_linearnost a sab:Sablon ;
+    rdfs:label "Prepoznavanje linearne funkcije iz jednačine, grafika ili tabele"@sr ;
+    sab:rgIme "lf_8fa3_linearnost" ;
+    sab:standard lf:std_8_F_A_3 ;
+    sab:implementacija "linearnost" ;
+    sab:atributTezine sab:A_8FA3_zamka ;
+    sab:atributKompetencije sab:K_8FA3_prikaz ;
+    sab:pravilo sab:R_8FA3_jednacina , sab:R_8FA3_grafik , sab:R_8FA3_tabela ;
+    sab:tekst
+        [ sab:kljuc "jednacina" ; sab:sadrzaj "Funkcija je data jednačinom {jednacina}." ] ,
+        [ sab:kljuc "tabela" ; sab:sadrzaj "Funkcija je data tabelom:\n\n{tabela}" ] ,
+        [ sab:kljuc "grafik" ; sab:sadrzaj "Na grafiku funkcije označene su tačke {tacke}, i grafik prolazi kroz sve njih." ] ,
+        [ sab:kljuc "pitanje" ; sab:sadrzaj "Da li je ova funkcija linearna, odnosno da li je njen grafik prava?" ] ,
+        [ sab:kljuc "uputstvo" ; sab:sadrzaj "Odgovori sa: da ili ne." ] .
+
+sab:A_8FA3_zamka a sab:AtributTezine ;
+    rdfs:label "Zamka u prikazu"@sr ;
+    sab:imePolja "zamka" ; sab:tipVrednosti "string" ; sab:redosled 1 ;
+    sab:obrazlozenje "Jednačina: implicitni oblik i zagrade sakrivaju stepen promenljive, pa učenik sudi po izgledu (npr. y = x(x + 2) − x² je linearna). Tabela i tačke: kada x nisu ravnomerno raspoređeni, jednake promene y ne znače linearnost i obrnuto (Eedi: \"Assumes that values in a table are consecutive\"); nesortirani x i jedna pomerena vrednost traže proveru svih parova."@sr ;
+    sab:nivo [ a sab:NivoAtributa ; sab:indeks 0 ; sab:vrednost "nema" ;
+               rdfs:label "jednačina oblika y = ... bez zagrada; tačke sa uzastopnim x"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 1 ; sab:vrednost "oblik" ;
+               rdfs:label "jednačina u implicitnom obliku; tačke sa neravnomernim x u rastućem redosledu"@sr ] ,
+             [ a sab:NivoAtributa ; sab:indeks 2 ; sab:vrednost "skrivena" ;
+               rdfs:label "jednačina y = ... sa zagradama koje treba srediti; tačke sa nesortiranim x"@sr ] .
+
+sab:K_8FA3_prikaz a sab:AtributKompetencije ;
+    sab:imePolja "prikaz" ; sab:dozvoljeno "jednacina" , "grafik" , "tabela" ; sab:podrazumevano "jednacina" .
+
+sab:R_8FA3_jednacina a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FA3_prikaz ; sab:vrednost "jednacina" ] ;
+    sab:meri lf:lc_646a03d8-7880-5331-8ac5-ab4912d891ca .   # Identify the equation y = mx + b as representing a linear function
+
+sab:R_8FA3_grafik a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FA3_prikaz ; sab:vrednost "grafik" ] ;
+    sab:meri lf:lc_19cec163-412b-5bb2-bddf-f54d76cbd37a .   # Identify the graph of a line as representing a linear function
+
+sab:R_8FA3_tabela a sab:PraviloKompetencije ;
+    sab:uslov [ sab:atribut sab:K_8FA3_prikaz ; sab:vrednost "tabela" ] ;
+    sab:meri lf:lc_469afc42-3bc5-5b32-b937-e05b8bdcbd2e .   # Recognize and give examples of functions that are (or are not) linear
